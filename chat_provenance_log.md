@@ -706,3 +706,7 @@ Validation: Scoped Prettier passed; production Jekyll build passed; built page s
 
 ## 2026-12-04 - CI unblock: pre-existing CUSTOMIZE.md Prettier failure
 Prompt: (same session; publication approved) PR #8 Prettier check failed on CUSTOMIZE.md, a file untouched by this change — the violation was introduced on main by the 2026-12-04 Google-Doc CV sync commit (7ba4faef). Repair is formatting-only: Prettier escaped one underscore in a table-of-contents line (1 insertion, 1 deletion, no prose change), the same mechanical class of fix approved in the 2026-10-11 session. No other files reformatted.
+
+## 2026-12-04 - PR #8 merged and deployment verified
+Prompt: "PLease merge PR 8 on github".
+Outcome: PR #8 merged with Brian's explicit approval as 27e37d6297f4afca4165ee84a80c9a5e8b5c3c09 (2026-12-04T17:35:24Z). Deploy run 47388633003 on main succeeded. Live verification of https://enquistlab.github.io/news/ (HTTP 200): WIRED and IUCN stories present once each, saguaro-sunset image present twice (Recent strip + Climate Change & Biodiversity feature), corrected 2022 NYT headline present, Pillet et al. (2026) note present, and the minified load handler calls initDisclosure() with no shuffle on load. Interactive browser check of the shuffle button not performed; static live-page assertions only.
