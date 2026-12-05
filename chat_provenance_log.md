@@ -719,3 +719,6 @@ Validation: live-region-controller accessibility specialist reviewed the diff (p
 
 ## 2026-12-05 - Recurring CUSTOMIZE.md Prettier CI failure, second unblock
 Prompt: (same session) PR #9 Prettier check failed again on CUSTOMIZE.md — the nightly Google-Doc CV sync on main re-introduced the same unformatted underscore line fixed yesterday in PR #8. Applied the identical formatting-only repair. Recurrence flagged to Brian: the durable fix is either formatting CUSTOMIZE.md in the sync workflow or adding it to .prettierignore; not done here without approval.
+
+## 2026-12-05 - Shuffle fix merged and live-verified
+Outcome: PR #9 merged as ab5d3db0e0f7ed975e3fff4c460159934c88153b; Deploy site run succeeded. Live Playwright verification on https://enquistlab.github.io/news/: click shuffles section order, viewport scrolls to the new first section (top = 0), keyboard focus lands on its h2, status live region present, zero page errors; page still loads in source order with Climate Change & Biodiversity first. Pre-existing and untouched: CodeQL workflow failure on main, and ORB-blocked Wikimedia thumbnails (hidden by the existing onerror fallback).
