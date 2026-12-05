@@ -6,6 +6,17 @@ nav: false
 nav_order: 3.15
 _styles: |
   .section-jump-nav { display: none !important; }
+  .news-shuffle-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
 ---
 
 <div class="news-page">
@@ -19,6 +30,8 @@ _styles: |
 </figure>
 
 <button id="news-shuffle-btn" onclick="shuffleNewsSections()" aria-label="Shuffle news sections">&#x21C4; Shuffle sections</button>
+
+<p id="news-shuffle-status" class="news-shuffle-status" role="status"></p>
 
 <nav class="news-section-nav" aria-label="Jump to section">
   <a href="#climate-biodiversity">Climate Change &amp; Biodiversity</a>
@@ -222,6 +235,8 @@ function initDisclosure() {
   });
 }
 
+var shuffleStatusTimer = null;
+
 function shuffleNewsSections() {
   var container = document.querySelector('.news-page');
   if (!container) return;
@@ -242,6 +257,25 @@ function shuffleNewsSections() {
 
   // Re-run disclosure so buttons sit in the correct DOM position after reorder
   initDisclosure();
+
+  // The shuffled sections sit below the fold, so move focus and the
+  // viewport there and announce the result for screen-reader users
+  var firstHeading = sections[0].querySelector('h2');
+  var status = document.getElementById('news-shuffle-status');
+  if (status && firstHeading) {
+    if (shuffleStatusTimer) window.clearTimeout(shuffleStatusTimer);
+    status.textContent = 'Sections shuffled. Now starting with ' + firstHeading.textContent + '.';
+    // Empty the region afterwards so the next shuffle writes into a clean region
+    shuffleStatusTimer = window.setTimeout(function () {
+      status.textContent = '';
+    }, 2000);
+  }
+  if (firstHeading) {
+    firstHeading.setAttribute('tabindex', '-1');
+    firstHeading.focus({ preventScroll: true });
+  }
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  sections[0].scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
 }
 
 document.addEventListener('DOMContentLoaded', function () {
