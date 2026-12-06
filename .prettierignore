@@ -14,3 +14,9 @@ _data/citations.yml
 _data/people.yml
 agents/prompt_log.md
 chat_provenance_log.md
+# Rewritten by the Auto-update-TOC workflow (doctoc), whose escaping
+# conflicts with Prettier and re-breaks the check after every format
+CUSTOMIZE.md
+# Generated accessibility audit artifacts (untracked)
+.a11y-history/
+WEB-ACCESSIBILITY-AUDIT.md

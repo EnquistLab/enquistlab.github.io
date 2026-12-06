@@ -42,18 +42,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          # PR: lean scan (javascript-typescript only)
-          - language: javascript-typescript
-            build-mode: none
-            skip-pr: false
-          # Schedule: deep scan (add ruby for weekly comprehensive coverage)
-          - language: ruby
-            build-mode: none
-            skip-pr: true
-    # Skip ruby scan for pull requests; keep it for push/schedule
-    if:
-      github.event_name != 'pull_request' || !matrix.skip-pr
+        # PRs get a lean javascript-typescript scan; pushes and the weekly
+        # schedule also scan ruby. The event-conditional include list lives
+        # here because the matrix context is not available in a job-level
+        # `if`, which previously made the whole workflow fail at startup.
+        include: >-
+          ${{ github.event_name == 'pull_request'
+          && fromJSON('[{"language": "javascript-typescript", "build-mode": "none"}]')
+          || fromJSON('[{"language": "javascript-typescript", "build-mode": "none"}, {"language": "ruby", "build-mode": "none"}]') }}
       # CodeQL supports the following values keywords for 'language': 'c-cpp', 'csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby', 'swift'
       # Use `c-cpp` to analyze code written in C, C++ or both
       # Use 'java-kotlin' to analyze code written in Java, Kotlin or both
