@@ -136,7 +136,7 @@ The [Plant Functional Trait Courses](https://plantfunctionaltraitscourses.w.uib.
 
 <img src="{{ '/assets/img/wordpress/bien_logo_notext-1.png' | relative_url }}" alt="BIEN — Botanical Information and Ecology Network" style="max-width:220px;width:100%;display:block;margin:0.5rem 0 1.2rem;">
 
-The [BIEN project](https://biendata.org/) compiles and standardizes occurrence records, trait measurements, and plot data for vascular plants of the Western Hemisphere — one of the largest plant biodiversity synthesis efforts globally. The database integrates more than 284 million records: herbarium specimens, citizen-science observations, and plot inventories spanning roughly 1800s–present, with taxonomic reconciliation and coordinate-level QA filtering ([Enquist et al. 2026](https://doi.org/10.1111/2041-210x.70274), _Methods in Ecology and Evolution_).
+The [BIEN project](https://biendata.org/) compiles and standardizes a global database of plant observations, functional traits, vegetation plots, and geographic ranges — one of the largest plant biodiversity synthesis efforts. The database integrates more than 284 million records: herbarium specimens, citizen-science observations, and plot inventories spanning roughly 1800s–present, with taxonomic reconciliation and coordinate-level QA filtering ([Enquist et al. 2026](https://doi.org/10.1111/2041-210x.70274), _Methods in Ecology and Evolution_).
 
 ---
 
@@ -167,19 +167,19 @@ The [BIEN GeoSpatial portal](https://biendata.org/) provides web-based access to
 <div class="bien-apps-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0.85rem;margin:0.9rem 0 1.2rem;">
 
 <div style="border:1px solid var(--global-divider-color,#ddd);border-radius:6px;padding:0.9rem;">
-  <strong><a href="https://benquist.shinyapps.io/bien-species-shinyapp/" target="_blank" rel="noopener">▶ BIEN Species Explorer</a></strong><br>
+  <strong><a href="https://benquist.shinyapps.io/bien-species-shinyapp/" target="_blank" rel="noopener">BIEN Species Explorer</a></strong><br>
   <span style="font-size:0.87rem;">Browse occurrence records and range maps for ~120,000 Western Hemisphere plant species. Filter by native status, political unit, and elevation; download georeferenced records and range polygons.</span><br>
   <small><a href="https://github.com/benquist/BIEN-SpeciesShinyApp#readme" target="_blank" rel="noopener">GitHub README</a></small>
 </div>
 
 <div style="border:1px solid var(--global-divider-color,#ddd);border-radius:6px;padding:0.9rem;">
-  <strong><a href="https://benquist.shinyapps.io/bien-traits-shinyapp/" target="_blank" rel="noopener">▶ BIEN Traits Explorer</a></strong><br>
+  <strong><a href="https://benquist.shinyapps.io/bien-traits-shinyapp/" target="_blank" rel="noopener">BIEN Traits Explorer</a></strong><br>
   <span style="font-size:0.87rem;">Query, map, and export plant functional trait observations. Supports multi-species input, coverage preview, mapped observations, and reproducible R export code with full provenance metadata.</span><br>
   <small><a href="https://github.com/benquist/BIEN_Trait_Shiny_App#readme" target="_blank" rel="noopener">GitHub README</a></small>
 </div>
 
 <div style="border:1px solid var(--global-divider-color,#ddd);border-radius:6px;padding:0.9rem;">
-  <strong><a href="https://benquist.shinyapps.io/bien-data-loader/" target="_blank" rel="noopener">▶ BIEN Data Loader</a></strong><br>
+  <strong><a href="https://benquist.shinyapps.io/bien-data-loader/" target="_blank" rel="noopener">BIEN Data Loader</a></strong><br>
   <span style="font-size:0.87rem;">Upload a species list to retrieve, review, and bulk-export BIEN occurrence and trait data. Designed for batch queries and downstream biodiversity analysis workflows.</span><br>
   <small><a href="https://github.com/benquist/BIEN_Data_Loader#readme" target="_blank" rel="noopener">GitHub README</a></small>
 </div>

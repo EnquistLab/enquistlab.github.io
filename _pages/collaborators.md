@@ -14,7 +14,7 @@ The lab's research runs through long-term, multi-team collaborations. These part
 
 ### Biodiversity Informatics & Synthesis
 
-- **[BIEN — Botanical Information and Ecology Network](https://biendata.org/)** — the lab co-leads this synthesis of occurrence, trait, and range data for Western Hemisphere plants ([Enquist et al. 2026](https://doi.org/10.1111/2041-210x.70274)). See [Research]({{ '/research/' | relative_url }}) and [Tools & Data]({{ '/resources/' | relative_url }}).
+- **[BIEN — Botanical Information and Ecology Network](https://biendata.org/)** — the lab co-leads this global synthesis of plant observations, traits, vegetation plots, and geographic ranges ([Enquist et al. 2026](https://doi.org/10.1111/2041-210X.70274)). See [Research]({{ '/research/' | relative_url }}) and [Tools & Data]({{ '/resources/' | relative_url }}).
 - **[Open Traits Network](https://opentraits.org/)** — a global community standardizing and integrating trait data across all organisms; the lab is a co-founding member ([Gallagher et al. 2020](https://doi.org/10.1038/s41559-020-1109-6)).
 - **[TRY Plant Trait Database](https://www.try-db.org/)** and **[GBIF](https://www.gbif.org/)** — partner databases whose records flow through the lab's data-quality and reconciliation pipelines.
 
@@ -22,7 +22,7 @@ The lab's research runs through long-term, multi-team collaborations. These part
 
 ### Conservation Planning
 
-- **SPARC — Spatial Planning for Protected Areas in Response to Climate Change** — a collaboration with [Conservation International](https://www.conservation.org/gef/project/sparc) and university partners that identifies conservation priorities under current and future climates, using BIEN species data. Explore the [SPARC Irrecoverable Carbon & Biodiversity Explorer]({{ '/conservation-impacts/' | relative_url }}#sparc-app) and the lab's [conservation impacts]({{ '/conservation-impacts/' | relative_url }}) page.
+- **SPARC — Spatial Planning for Protected Areas in Response to Climate Change** — a collaboration with [Conservation International](https://www.conservation.org/gef/project/sparc) and university partners that identifies conservation priorities under current and future climates, using BIEN species data. Explore the [SPARC Irrecoverable Carbon & Biodiversity Explorer]({{ '/conservation-impacts/' | relative_url }}#sparc-app) on the lab's [conservation impacts page]({{ '/conservation-impacts/' | relative_url }}).
 
 ![SPARC map showing conservation priorities under climate change]({{ '/assets/img/wordpress/sparc_overview_map.jpg' | relative_url }})
 

@@ -1,0 +1,29 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "_pages/conservation-impacts.md (post chip update)"
+  ],
+  "findings": [
+    {
+      "rule": "MD-DASH-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/conservation-impacts.md (16 locations)",
+      "summary": "Em dashes in prose.",
+      "fix": "DECLINED: no configured dash preference; site prose style; not a WCAG AA failure.",
+      "evidence": "various"
+    },
+    {
+      "rule": "MD-LANG-001",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "multiple",
+      "summary": "Several paragraphs over 40 words.",
+      "fix": "DECLINED: multi-sentence paragraphs within readable bounds; advisory only.",
+      "evidence": "various"
+    }
+  ],
+  "passed": [
+    "Domains 1,2,4,5,6,8 pass"
+  ]
+}

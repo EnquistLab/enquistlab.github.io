@@ -40,7 +40,7 @@ nav_order: 3.5
   <a class="home-pillar" href="#sparc-app">
     <div class="home-pillar__number">284M+</div>
     <div class="home-pillar__head">Plant Records Integrated</div>
-    <div class="home-pillar__sub">BIEN — integrated occurrence, trait, and range data for Western Hemisphere plants (Enquist et al. 2026)</div>
+    <div class="home-pillar__sub">BIEN — a global integrated database of plant observations, traits, and ranges (Enquist et al. 2026)</div>
   </a>
 
   <a class="home-pillar" href="#protected-areas">

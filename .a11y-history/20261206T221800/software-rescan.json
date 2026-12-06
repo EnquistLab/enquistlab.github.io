@@ -1,0 +1,29 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "_pages/software.md (post BIEN-global update)"
+  ],
+  "findings": [
+    {
+      "rule": "MD-EMOJI-REMOVE",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/software.md:170,176,182",
+      "summary": "Decorative play symbols in app links.",
+      "fix": "FIXED: removed the three leading play symbols per the chosen emoji-remove mode.",
+      "evidence": "BIEN Species Explorer / Traits Explorer / Data Loader"
+    },
+    {
+      "rule": "MD-HEADING-NO-H1",
+      "wcag": "1.3.1 A",
+      "severity": "moderate",
+      "location": "_pages/software.md:10",
+      "summary": "No Markdown H1.",
+      "fix": "RESOLVED-NO-CHANGE: template supplies H1.",
+      "evidence": "## Software & Open Data"
+    }
+  ],
+  "passed": [
+    "Domains 1,2,4,6,8,9 pass"
+  ]
+}
