@@ -339,7 +339,17 @@ Enquist (2003) extended this reasoning to macroevolution, connecting Cope's Rule
 
 Understanding and predicting the dynamics of biodiversity requires access to standardized, integrated, and reliable biological data. Yet much of the world's biodiversity information remains fragmented across institutions, databases, publications, and geographic regions.
 
-The [Botanical Information and Ecology Network (BIEN)](https://biendata.org/) is an international collaborative research initiative that seeks to overcome these barriers and advance a more open, integrative, and predictive science of biodiversity. BIEN develops two complementary resources: a **global database** integrating plant observations, functional traits, vegetation plots, and geographic ranges, and an **ecosystem of open-source informatics tools** that enable researchers to standardize, validate, integrate, visualize, and analyze biodiversity data. The current database integrates more than 284 million botanical observation records spanning roughly the 1800s to the present.
+The [Botanical Information and Ecology Network (BIEN)](https://biendata.org/) is an international collaborative research initiative that seeks to overcome these barriers and advance a more open, integrative, and predictive science of biodiversity. BIEN develops two complementary resources: a **global database** integrating plant observations, functional traits, vegetation plots, and geographic ranges, and an **ecosystem of open-source informatics tools** that enable researchers to standardize, validate, integrate, visualize, and analyze biodiversity data.
+
+The table below summarizes the current BIEN 4.2 release ([Enquist et al. 2026](https://doi.org/10.1111/2041-210X.70274), Table 3):
+
+| BIEN 4.2 resource                             |       Count |
+| --------------------------------------------- | ----------: |
+| Botanical observation records                 | 284,466,171 |
+| Trait measurements (54 standardized traits)   |  25,932,454 |
+| Vegetation plots                              |     363,258 |
+| Modeled OpenRange species range maps (global) |     289,743 |
+| Curated species range maps (Americas)         |      98,829 |
 
 Through its taxonomic, geographic, geocoordinate-validation, and native-species resolution services, BIEN addresses many of the challenges of integrating heterogeneous biodiversity data. Rather than simply deleting questionable observations, BIEN's validation services augment records with quality-control flags, allowing researchers to apply the filters appropriate to their scientific questions.
 

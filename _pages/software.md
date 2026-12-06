@@ -144,7 +144,7 @@ The [BIEN project](https://biendata.org/) compiles and standardizes a global dat
 
 <img src="/assets/img/bien_hex.png" alt="R BIEN hex sticker" style="float:right;width:120px;margin:0 0 0.8rem 1.2rem;">
 
-The `BIEN` R package provides programmatic access to BIEN's integrated plant occurrence records, ~100,000 species range maps, and plant trait data for the New World.
+The `BIEN` R package provides programmatic access to BIEN's integrated plant occurrence records, trait data, and 98,829 curated species range maps for the Americas, with 289,743 modeled global range maps available through the companion OpenRange package.
 
 <div style="display:flex;flex-wrap:wrap;gap:0.5rem 1.2rem;margin:0.4rem 0 0.8rem;font-size:0.93rem;">
   <span><strong>CRAN:</strong> <a href="https://cran.r-project.org/package=BIEN">BIEN on CRAN</a></span>
