@@ -1,0 +1,19 @@
+{
+  "skill": "keyboard-navigator",
+  "scope": ["/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/news.md"],
+  "findings": [],
+  "passed": [
+    "2.1.1 Keyboard (A): every new element is a native <a href>, reachable by Tab and activated by Enter",
+    "2.4.3 Focus Order (A): tab order follows DOM order, which matches visual order in strip, feature, and card grid",
+    "No tabindex introduced; no positive-tabindex reordering",
+    "No keyboard trap: static anchors only; no focus-capturing script or widget added",
+    "Only inline handler is onerror on <img> (error-recovery, not user interaction)",
+    "Scrollable strip remains keyboard-operable: every child is a focusable anchor",
+    "No focus-indicator suppression in the diff (2.4.7 unaffected)",
+    "2.1.4 Character Key Shortcuts (A): no key handlers added"
+  ],
+  "notes": [
+    "Static review from DOM order and stylesheet; no CSS order/row-reverse/float reordering found for the affected containers.",
+    "target=_blank without warning is a pre-existing site-wide pattern (AAA concern only)."
+  ]
+}

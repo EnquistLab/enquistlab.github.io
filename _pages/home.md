@@ -15,11 +15,11 @@ nav_order: 1
 </div>
 
 <div class="home-mission">
-  <p>We study how biodiversity, traits, and ecosystem function scale from individual organisms to whole ecosystems — and the mechanisms underlying how those patterns have and will shift under climate change and land-use pressure.</p>
+  <p>We study how biodiversity, traits, and ecosystem function scale from individual organisms to whole ecosystems — and the mechanisms that determine how those patterns shift under climate change and land use.</p>
 </div>
 
 <div class="home-recruitment-status">
-  <a class="status-chip status-chip--info" href="{{ '/join/' | relative_url }}">Graduate inquiries welcome &rarr; Learn about joining the lab</a>
+  <a class="status-chip status-chip--info" href="{{ '/join/' | relative_url }}">Now accepting graduate inquiries &rarr; Join the lab</a>
   <a href="{{ '/resources/' | relative_url }}">Tools &amp; Data</a>
 </div>
 

@@ -1,0 +1,45 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/research.md"
+  ],
+  "findings": [
+    {
+      "rule": "MD-HEADING-001",
+      "wcag": "1.3.1 A",
+      "severity": "moderate",
+      "location": "_pages/research.md:10",
+      "summary": "No Markdown H1.",
+      "fix": "RESOLVED-NO-CHANGE: layout supplies H1 from front-matter title.",
+      "evidence": "## Research Program"
+    },
+    {
+      "rule": "MD-PLAIN-002",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "_pages/research.md:88",
+      "summary": "Sentence over 40 words.",
+      "fix": "DECLINED: pre-existing theory prose; splitting would alter meaning; kept.",
+      "evidence": "Metabolic Scaling Theory rests on a central insight..."
+    },
+    {
+      "rule": "MD-PLAIN-002",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "_pages/research.md:322",
+      "summary": "Sentence over 40 words (284M records).",
+      "fix": "FIXED: split into two sentences.",
+      "evidence": "The database integrates more than 284 million records..."
+    }
+  ],
+  "passed": [
+    "Domain 1",
+    "Domain 2",
+    "Domain 3",
+    "Domain 4",
+    "Domain 5",
+    "Domain 6",
+    "Domain 8",
+    "Domain 9"
+  ]
+}

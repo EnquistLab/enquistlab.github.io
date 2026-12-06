@@ -1,0 +1,70 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/field-sites.md"
+  ],
+  "findings": [
+    {
+      "rule": "MD-HEADING-NO-H1",
+      "wcag": "1.3.1 A",
+      "severity": "moderate",
+      "location": "_pages/field-sites.md:10",
+      "summary": "No Markdown H1.",
+      "fix": "RESOLVED-NO-CHANGE: layout supplies H1 from front-matter title.",
+      "evidence": "## Field Sites & Long-Term Research"
+    },
+    {
+      "rule": "MD-DASH-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/field-sites.md:18",
+      "summary": "Em dashes in prose.",
+      "fix": "DECLINED: no configured dash preference; site prose style.",
+      "evidence": "Guanacaste \u2014 among the oldest..."
+    },
+    {
+      "rule": "MD-LANGUAGE-LONG-SENTENCE",
+      "wcag": "3.1.5 AAA",
+      "severity": "minor",
+      "location": "_pages/field-sites.md:62",
+      "summary": "TransPlant sentence over 40 words.",
+      "fix": "FIXED: split into two sentences.",
+      "evidence": "The RMBL experiment is part of the broader TransPlant Network..."
+    },
+    {
+      "rule": "MD-LANGUAGE-JARGON",
+      "wcag": "3.1.5 AAA",
+      "severity": "minor",
+      "location": "_pages/field-sites.md:20",
+      "summary": "Specialized terms (censused, stems) without gloss.",
+      "fix": "DECLINED: standard forest-plot terminology; AAA-level advisory.",
+      "evidence": "originally censused in 1976"
+    },
+    {
+      "rule": "MD-LANGUAGE-LONG-SENTENCE",
+      "wcag": "3.1.5 AAA",
+      "severity": "minor",
+      "location": "_pages/field-sites.md:207",
+      "summary": "Kos\u00f1ipata sentence over 40 words.",
+      "fix": "FIXED: split into two sentences.",
+      "evidence": "The core study area..."
+    },
+    {
+      "rule": "MD-LANGUAGE-LONG-SENTENCE",
+      "wcag": "3.1.5 AAA",
+      "severity": "minor",
+      "location": "_pages/field-sites.md:213",
+      "summary": "Key-findings sentence list over 40 words.",
+      "fix": "DECLINED: semicolon-separated findings list with citations; restructuring risks citation drift; AAA advisory.",
+      "evidence": "Key findings include..."
+    }
+  ],
+  "passed": [
+    "Domain 1",
+    "Domain 2",
+    "Domain 4",
+    "Domain 5",
+    "Domain 6",
+    "Domain 8"
+  ]
+}

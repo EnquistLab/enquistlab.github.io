@@ -24,18 +24,17 @@ Code and public tools associated with current and ongoing lab projects.
 <div class="resources-hero-grid">
 	<figure class="resources-hero-grid__lead">
 		<img src="{{ '/assets/img/wordpress/dsc_3236.jpeg' | relative_url }}" alt="Cloud-forest mountain slope along an Andean elevational transect" loading="lazy">
-		<figcaption>Elevational campaigns tie field sampling to climate gradients and synthesis-ready datasets.</figcaption>
+		<figcaption>Cloud forest along an Andean elevational transect.</figcaption>
 	</figure>
 	<figure>
 		<img src="{{ '/assets/img/wordpress/dsc_3443.jpeg' | relative_url }}" alt="Snow-covered Andean peaks above alpine field terrain" loading="lazy">
-		<figcaption>Lab resources are built across linked mountain, forest, and climate-gradient systems.</figcaption>
+		<figcaption>High-Andean peaks above an alpine sampling area.</figcaption>
 	</figure>
 	<figure>
 		<img src="{{ '/assets/img/wordpress/img_0597.jpg' | relative_url }}" alt="Old-growth conifer forest with very small field crew at the base of towering trees" loading="lazy">
-		<figcaption>Long-term plot measurements connect forest structure, demography, and open data workflows.</figcaption>
+		<figcaption>Field crew at the base of old-growth conifers in a long-term plot.</figcaption>
 	</figure>
 </div>
-<p class="resources-hero-note">Lab software and open data products are built from the same pipeline: field observations, curated synthesis databases, and decision-oriented ecological analyses.</p>
 
 <style>
   .resources-hero-grid {
@@ -85,15 +84,6 @@ Code and public tools associated with current and ongoing lab projects.
   }
 </style>
 
-### Lab Resources
-
-- [Teaching and training]({{ '/teaching/' | relative_url }})
-- [News archive]({{ '/news/' | relative_url }})
-- [Blog]({{ '/blog/' | relative_url }})
-- [Press and media]({{ '/press-media/' | relative_url }})
-
----
-
 ### PFTC Resources
 
 The [Plant Functional Trait Courses](https://plantfunctionaltraitscourses.w.uib.no/) are a major training pipeline for the lab's field-based trait ecology work. They combine hands-on sampling, data curation, community ecology, and quantitative analysis across diverse field settings.
@@ -142,13 +132,11 @@ The [Plant Functional Trait Courses](https://plantfunctionaltraitscourses.w.uib.
 
 ---
 
----
-
 ### BIEN: Botanical Information & Ecology Network
 
 <img src="{{ '/assets/img/wordpress/bien_logo_notext-1.png' | relative_url }}" alt="BIEN — Botanical Information and Ecology Network" style="max-width:220px;width:100%;display:block;margin:0.5rem 0 1.2rem;">
 
-The [BIEN project](https://biendata.org/) compiles and standardizes occurrence records, trait measurements, and plot data for vascular plants of the Western Hemisphere — one of the largest plant biodiversity synthesis efforts globally. The database integrates herbarium specimens, citizen-science observations, and plot inventories spanning roughly 1800s–present, with taxonomic reconciliation against a versioned plant name backbone and coordinate-level QA filtering ([Enquist et al. 2026](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210x.70274), _Methods in Ecology and Evolution_).
+The [BIEN project](https://biendata.org/) compiles and standardizes occurrence records, trait measurements, and plot data for vascular plants of the Western Hemisphere — one of the largest plant biodiversity synthesis efforts globally. The database integrates more than 284 million records: herbarium specimens, citizen-science observations, and plot inventories spanning roughly 1800s–present, with taxonomic reconciliation and coordinate-level QA filtering ([Enquist et al. 2026](https://doi.org/10.1111/2041-210x.70274), _Methods in Ecology and Evolution_).
 
 ---
 
@@ -156,7 +144,7 @@ The [BIEN project](https://biendata.org/) compiles and standardizes occurrence r
 
 <img src="/assets/img/bien_hex.png" alt="R BIEN hex sticker" style="float:right;width:120px;margin:0 0 0.8rem 1.2rem;">
 
-The `BIEN` R package provides programmatic access to ~85 million botanical observations, ~100,000 species range maps, and plant trait data for the New World.
+The `BIEN` R package provides programmatic access to BIEN's integrated plant occurrence records, ~100,000 species range maps, and plant trait data for the New World.
 
 <div style="display:flex;flex-wrap:wrap;gap:0.5rem 1.2rem;margin:0.4rem 0 0.8rem;font-size:0.93rem;">
   <span><strong>CRAN:</strong> <a href="https://cran.r-project.org/package=BIEN">BIEN on CRAN</a></span>
@@ -325,11 +313,11 @@ library(co2fluxtent)
 
 Bootstraps trait distributions to propagate uncertainty from individual-level measurements to community-weighted means and higher-order community trait statistics. Addresses a key challenge in trait-based ecology: raw community-weighted mean (CWM) calculations ignore intraspecific trait variation and sampling uncertainty. `traitstrap` implements parametric bootstrapping that draws from species-level trait distributions, weighted by abundance, producing CWMs with full uncertainty quantification suitable for downstream modeling.
 
-Works directly with trait data from BIEN, TRY, and comparable databases, and is designed to integrate with the lab's [Trait Driver Theory](https://www.nature.com/articles/s41477-019-0506-6) framework ([Enquist et al. 2015](https://www.sciencedirect.com/science/chapter/bookseries/pii/S0065250415000070); [Šímová & Enquist 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/geb.12645)).
+Works directly with trait data from BIEN, TRY, and comparable databases, and is designed to integrate with the lab's [Trait Driver Theory](https://www.nature.com/articles/s41477-019-0506-6) framework ([Enquist et al. 2015](https://doi.org/10.1016/bs.aecr.2015.02.001); [Enquist et al. 2017](https://doi.org/10.1111/geb.12645)).
 
 - **CRAN:** [traitstrap](https://cran.r-project.org/web/packages/traitstrap/index.html)
 - **GitHub:** [Plant-Functional-Trait-Course/traitstrap](https://github.com/Plant-Functional-Trait-Course/traitstrap)
-- **Citation:** Maitner, B. S., et al. (2023). On the utility of the community-weighted mean of trait distributions. _Methods in Ecology and Evolution_, _14_(7), 1706–1714. [https://doi.org/10.1111/2041-210X.14160](https://doi.org/10.1111/2041-210X.14160)
+- **Citation:** Maitner, B. S., et al. (2023). Bootstrapping outperforms community-weighted approaches for estimating the shapes of phenotypic distributions. _Methods in Ecology and Evolution_, _14_(7), 1706–1714. [https://doi.org/10.1111/2041-210X.14160](https://doi.org/10.1111/2041-210X.14160)
 - **Vignette:** [traitstrap vignette](https://cran.r-project.org/web/packages/traitstrap/vignettes/)
 
 ```r
@@ -386,12 +374,14 @@ Pairs naturally with the lab's long-term ecosystem monitoring work at sites incl
 
 ---
 
-### Plant-O-Matic
+### Plant-O-Matic (legacy)
 
-Open software integrating biodiversity layers with mobile APIs to deliver plant identification and occurrence information.
+A mobile guide to the plants of the Americas: combined BIEN species range predictions with a device's location to deliver a localized species list for any point in North and South America. The original app is no longer maintained; the source code remains available.
 
-- **Citation:** Enquist et al. (2016) _Methods in Ecology and Evolution_
-- [GitHub](https://github.com/efitz/plantomatic)
+- **Citation:** Goldsmith, G. R., Morueta-Holme, N., Sandel, B., et al., & Enquist, B. J. (2016). Plant-O-Matic: a dynamic and mobile guide to all plants of the Americas. _Methods in Ecology and Evolution_, _7_(8), 960–965. [https://doi.org/10.1111/2041-210X.12548](https://doi.org/10.1111/2041-210X.12548)
+- **GitHub:** [efitz/plantomatic](https://github.com/efitz/plantomatic)
+
+---
 
 ### OpenTraits Network
 
@@ -404,7 +394,7 @@ OTN operates as an open science community: methods, tools, and data are made pub
 - **Website:** [opentraits.org](https://opentraits.org/)
 - **GitHub:** [open-traits-network](https://github.com/open-traits-network)
 - **Key paper:** Gallagher, R. V., et al. (2020). Open Science principles for accelerating trait-based science across the Tree of Life. _Nature Ecology & Evolution_, _4_(3), 294–303. [https://doi.org/10.1038/s41559-020-1109-6](https://doi.org/10.1038/s41559-020-1109-6)
-- **Data standards:** Keller, A., et al. (2023). A standardized dataset of trait observations from citizen science and natural history collections. _Methods in Ecology and Evolution_, _14_(1), 76–87. [https://doi.org/10.1111/2041-210X.14033](https://doi.org/10.1111/2041-210X.14033)
+- **Data standards:** Keller, A., et al. (2023). Ten (mostly) simple rules to future-proof trait data in ecological and evolutionary sciences. _Methods in Ecology and Evolution_, _14_(2), 444–458. [https://doi.org/10.1111/2041-210X.14033](https://doi.org/10.1111/2041-210X.14033)
 
 ---
 

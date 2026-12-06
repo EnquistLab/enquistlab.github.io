@@ -9,13 +9,13 @@ nav_order: 3.8
 
 ## Field Sites & Long-Term Research
 
-The lab works in many places around the globe, but much of our field work has focused on three primary systems: (i) long-term dynamics within a tropical forest in the Area de Conservacion Guanacaste, Costa Rica; (ii) an elevation transect at the Rocky Mountain Biological Lab in Colorado; and (iii) a global network of Gentry forest plots across latitudinal and elevational gradients. We also co-organize an international Plant Functional Trait Course program.
+The lab works in many places around the globe, but much of our fieldwork concentrates on six long-term systems: a tropical dry forest dynamics plot in the Área de Conservación Guanacaste, Costa Rica (SEFDP); an elevational monitoring transect and a whole-community transplant experiment at the Rocky Mountain Biological Laboratory in Colorado; the international Plant Functional Trait Courses; the ABERG/CHAMBASA Andes–Amazon transect in Peru; and the Forest MacroSystems network of Gentry-style forest plots spanning a latitudinal climate gradient.
 
 ---
 
 ### (1) San Emilio Forest Dynamics Plot (SEFDP)
 
-We organize a long-term forest dynamics plot in Santa Rosa National Park, Area de Conservacion Guanacaste — the largest and longest-running forest dynamics plot in the New World, now part of the [ForestGEO global forest network](https://forestgeo.si.edu/sites/san-emilio).
+We organize a long-term forest dynamics plot in Santa Rosa National Park, Área de Conservación Guanacaste — among the oldest and largest tropical forest dynamics plots in the New World, now part of the [ForestGEO global forest network](https://forestgeo.si.edu/sites/san-emilio).
 
 The SEFDP was originally censused in 1976 by George Stevens and Stephen Hubbell. All woody stems ≥ 3 cm diameter within a ~15 ha plot were measured and mapped. The plot was recensused in 1995–96, again in 2006–07, and most recently in a full resurvey in 2019–2021 (ForestGEO protocols, stems ≥ 1 cm). The plot contains approximately 50,000 individual trees of ~200 woody species. Research focuses on tree population dynamics, trait-based and ecophysiological approaches, and the influence of local soil and climate on forest change over nearly 50 years.
 
@@ -59,7 +59,7 @@ Since 2003 we have been monitoring ecosystem carbon fluxes, species composition 
 
 The [RMBL Climate Change Experiment](https://rmblclimatechangeexperiment.wordpress.com/) is a whole-community transplant experiment in the East River watershed near Crested Butte, Colorado. Beginning in 2017, intact 0.5 m² meadow turf blocks (plants plus soils) were moved up and down a ~400 m elevational gradient in Washington Gulch to simulate rapid climate shifts under controlled field conditions. This design allows direct tests of both climatic and biotic controls on plant communities by exposing intact community structure to warmer or cooler environments. Research integrates functional trait measurements, carbon and water fluxes, and species cover/height tracking to quantify community and ecosystem responses.
 
-The RMBL experiment is part of the broader [**TransPlant Network**](https://billurbektas.shinyapps.io/transplantshiny-1/) — a coordinated network of 22 elevation gradients distributed across 20 different mountainous regions of the Northern Hemisphere, [described in Bektas et al. (2024, _Ecography_)](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07378). Across the network, whole plant communities (vegetation "turfs" or monoliths, including soil) have been transplanted to lower elevations to simulate the effects of climate warming. The basic design involves moving turfs from a higher, cooler origin site to a lower, warmer destination site, providing experimental warming treatments that complement passive warming approaches. Sites span high-latitude and high-altitude systems from Scandinavia to China to the Rocky Mountains, capturing a wide range of background climates and plant community types (see Fig. 1 below). The network enables rigorous tests of how climate warming restructures plant functional diversity, community composition, productivity, and ecosystem carbon balance across contrasting ecological contexts.
+The RMBL experiment is part of the broader [**TransPlant Network**](https://billurbektas.shinyapps.io/transplantshiny-1/), described in [Bektas et al. (2024, _Ecography_)](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07378). The network coordinates 22 elevation gradients across 20 mountainous regions of the Northern Hemisphere. Across the network, whole plant communities (vegetation "turfs" or monoliths, including soil) have been transplanted to lower elevations to simulate the effects of climate warming. The basic design involves moving turfs from a higher, cooler origin site to a lower, warmer destination site, providing experimental warming treatments that complement passive warming approaches. Sites span high-latitude and high-altitude systems from Scandinavia to China to the Rocky Mountains, capturing a wide range of background climates and plant community types (see Fig. 1 below). The network enables rigorous tests of how climate warming restructures plant functional diversity, community composition, productivity, and ecosystem carbon balance across contrasting ecological contexts.
 
 TransPlant network data and experiment-specific results can be visualized on the dedicated Shiny app: [**billurbektas.shinyapps.io/transplantshiny-1**](https://billurbektas.shinyapps.io/transplantshiny-1/).
 
@@ -167,23 +167,23 @@ Our international [Plant Functional Trait Courses](https://plantfunctionaltraits
 
 #### Published PFTC Data Papers & Datasets
 
-**Peru Elevation Gradient (Puna Grasslands)**
-[Halbritter et al. (2024)](https://doi.org/10.1038/s41597-024-03149-8): "Plant trait and vegetation data along a 1314 m elevation gradient with fire history in Puna grasslands, Perú". _Scientific Data_. Covers 14 functional traits, community composition, and ecosystem fluxes over three years.
+**Peru Elevation Gradient (Puna Grasslands)** — Data paper
+[Halbritter et al. (2024)](https://doi.org/10.1038/s41597-024-02980-3): "Plant trait and vegetation data along a 1314 m elevation gradient with fire history in Puna grasslands, Perú". _Scientific Data_. Covers 14 functional traits, community composition, and ecosystem fluxes over three years.
 [[GitHub: PFTC_Peru]](https://github.com/Plant-Functional-Trait-Course/PFTC_Peru)
 
-**Norway Global Change Experiments**
-[Egelkraut et al. (2025)](https://doi.org/10.1038/s41597-025-04364-3): "Plant traits and associated ecological data from global change experiments and climate gradients in Norway". _Scientific Data_. Includes trait, hyperspectral, and CO₂ flux data from alpine and boreal grasslands.
+**Norway Global Change Experiments** — Data paper
+[Vandvik et al. (2025)](https://doi.org/10.1038/s41597-025-05509-4): "Plant traits and associated ecological data from global change experiments and climate gradients in Norway". _Scientific Data_. Includes trait, hyperspectral, and CO₂ flux data from alpine and boreal grasslands.
 [[GitHub: PFTC_Norway]](https://github.com/Plant-Functional-Trait-Course/PFTC_Norway)
 
-**Svalbard Arctic Study**
+**Svalbard Arctic Study** — Repository
 [EnquistLab PFTC4_Svalbard](https://github.com/Plant-Functional-Trait-Course/PFTC4_Svalbard): Dataset focused on eleven functional traits including leaf area, leaf dry matter content, specific leaf area, and nitrogen/carbon content.
 [[GitHub: PFTC4_Svalbard]](https://github.com/Plant-Functional-Trait-Course/PFTC4_Svalbard)
 
-**China Elevation Gradient**
+**China Elevation Gradient** — Repository
 [PFTC_1_2_China](https://github.com/Plant-Functional-Trait-Course/PFTC_1_2_China): Data from alpine elevation gradients, including experiments with open-top chambers (OTC) and plant transplants.
 [[GitHub: PFTC_1_2_China]](https://github.com/Plant-Functional-Trait-Course/PFTC_1_2_China)
 
-**South Africa Study**
+**South Africa Study** — Repository (data paper: [Halbritter et al. 2025](https://doi.org/10.1038/s41597-025-06045-x), _Scientific Data_)
 [PFTC7_South_Africa](https://github.com/Plant-Functional-Trait-Course/PFTC7_South_Africa): Dataset including vegetation height, percentage cover (bare soil, rock, moss), and plant community composition.
 [[GitHub: PFTC7_South_Africa]](https://github.com/Plant-Functional-Trait-Course/PFTC7_South_Africa)
 
@@ -204,7 +204,7 @@ Our international [Plant Functional Trait Courses](https://plantfunctionaltraits
 
 #### Andes Biodiversity and Ecosystems Research Group (ABERG)
 
-The [**Andes Biodiversity and Ecosystems Research Group (ABERG)**](https://www.andesconservation.org/) is an international research consortium led by [Miles Silman](https://bio.wfu.edu/faculty-and-staff/miles-silman/) (Wake Forest University) dedicated to understanding how biodiversity, ecosystem function, and carbon stocks vary across one of the world's most extraordinary mountain environments. Working through the [Amazon Conservation Association](https://www.andesconservation.org/) and its network of permanent field stations, ABERG coordinates long-term biological inventories, process-based ecosystem monitoring, and conservation-relevant research across the eastern Andean slope of southern Peru. The core study area — the Kosñipata Valley in Madre de Dios / Cusco, within and adjacent to **Manu National Park and Biosphere Reserve** — spans nearly 3,500 m of elevation from lowland Amazonian forest (~400 m) through lower and upper montane cloud forest to puna grasslands (~3,800 m), traversing one of the steepest environmental and biodiversity gradients on Earth. The ABERG research community brings together ecologists, taxonomists, remote sensing scientists, and biogeochemists from universities across Peru, Europe, and North America. Brian Enquist's lab at the University of Arizona is a long-standing core research partner, contributing trait-based, macroecological, and scaling analyses across the gradient.
+The [**Andes Biodiversity and Ecosystems Research Group (ABERG)**](https://www.andesconservation.org/) is an international research consortium led by [Miles Silman](https://bio.wfu.edu/faculty-and-staff/miles-silman/) (Wake Forest University) that studies how biodiversity, ecosystem function, and carbon stocks vary across the eastern Andean slope of southern Peru. The core study area is the Kosñipata Valley, within and adjacent to **Manu National Park and Biosphere Reserve**. It spans nearly 3,500 m of elevation, from lowland Amazonian forest (~400 m) through montane cloud forest to puna grasslands (~3,800 m) — one of the steepest environmental and biodiversity gradients on Earth. Working through the [Amazon Conservation Association](https://www.amazonconservation.org/) and its network of permanent field stations, ABERG coordinates long-term biological inventories, ecosystem monitoring, and conservation-relevant research, bringing together ecologists, taxonomists, remote sensing scientists, and biogeochemists from universities across Peru, Europe, and North America. The Enquist Lab is a long-standing core research partner, contributing trait-based, macroecological, and scaling analyses across the gradient.
 
 #### CHAnging Montane Biodiversity And Structure Along the Andes (CHAMBASA)
 

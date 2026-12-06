@@ -11,7 +11,7 @@ nav_order: 3.5
   <img src="{{ '/assets/img/field/sefdp_forest_canopy.jpg' | relative_url }}" alt="Tropical forest canopy — a living archive of biodiversity and carbon" loading="eager">
   <div class="hero-home__overlay">
     <h1 class="hero-home__title">Science in Service&nbsp;of&nbsp;Nature</h1>
-    <p class="hero-home__sub">Turning the world's largest biodiversity datasets into decisions that protect life on Earth</p>
+    <p class="hero-home__sub">Using the BIEN plant database to inform conservation planning, extinction-risk assessment, and protected-area design</p>
   </div>
 </div>
 
@@ -31,34 +31,22 @@ nav_order: 3.5
 
 <div class="home-pillars">
 
-  <a class="home-pillar" href="#conservation-planning">
-    <div class="home-pillar__number">150+</div>
-    <div class="home-pillar__head">Countries Analyzed</div>
-    <div class="home-pillar__sub">Scenario-based extinction risk and protected-area forecasts across the globe</div>
-  </a>
-
   <a class="home-pillar" href="#extinction-risk">
     <div class="home-pillar__number">50%+</div>
     <div class="home-pillar__head">Extinction Risk Reduction Possible</div>
-    <div class="home-pillar__sub">Pairing climate action with 30% land conservation can cut projected losses by half</div>
+    <div class="home-pillar__sub">Pairing climate action with 30% land conservation can cut projected losses by half (Hannah et al. 2020)</div>
   </a>
 
   <a class="home-pillar" href="#sparc-app">
     <div class="home-pillar__number">284M+</div>
     <div class="home-pillar__head">Plant Records Integrated</div>
-    <div class="home-pillar__sub">BIEN — the world's most comprehensive Western Hemisphere plant database</div>
+    <div class="home-pillar__sub">BIEN — integrated occurrence, trait, and range data for Western Hemisphere plants (Enquist et al. 2026)</div>
   </a>
 
   <a class="home-pillar" href="#protected-areas">
     <div class="home-pillar__number">30%</div>
     <div class="home-pillar__head">The Global Land Target</div>
-    <div class="home-pillar__sub">We map exactly where protection yields the greatest return for biodiversity and carbon</div>
-  </a>
-
-  <a class="home-pillar" href="{{ '/research/' | relative_url }}">
-    <div class="home-pillar__number">~300k</div>
-    <div class="home-pillar__head">Species Range Models</div>
-    <div class="home-pillar__sub">Global plant diversity mapped and forecast under multiple climate futures</div>
+    <div class="home-pillar__sub">We map where protection yields the greatest return for biodiversity and carbon</div>
   </a>
 
 </div>
@@ -67,9 +55,7 @@ nav_order: 3.5
 
 ## Explore Biodiversity Conservation Priorities — Interactively {#sparc-app}
 
-The SPARC Irrecoverable Carbon &amp; Biodiversity Explorer puts our science directly in your hands. Developed with conservation partners, it lets anyone — scientist, policymaker, or funder — zoom into any region on Earth and immediately see where irreplaceable biodiversity and carbon overlap, where protection is most urgent, and what is at stake if action is delayed.
-
-This is not a static map. It is a live decision-support tool built from hundreds of millions of biodiversity records and cutting-edge spatial prioritization models.
+The SPARC Irrecoverable Carbon &amp; Biodiversity Explorer, developed with conservation partners, maps where irreplaceable biodiversity and carbon overlap. Zoom to any region to see current protection, climate exposure, and spatial prioritization results built from BIEN occurrence records.
 
 <div style="margin: 2rem 0 1rem;">
   <iframe
@@ -89,14 +75,14 @@ This is not a static map. It is a live decision-support tool built from hundreds
 
 <figure class="field-photo">
   <img src="{{ '/assets/img/wordpress/sparc_overview_map.jpg' | relative_url }}" alt="SPARC conservation planning map showing priority regions for protected-area design across the Americas" loading="lazy">
-  <figcaption>SPARC integrates biodiversity data, climate scenarios, and spatial prioritization to identify where conservation investment will matter most — and what is lost if we wait.</figcaption>
+  <figcaption>SPARC integrates biodiversity data, climate scenarios, and spatial prioritization to identify where conservation investment delivers the greatest returns for biodiversity and carbon.</figcaption>
 </figure>
 
 ---
 
 ## Conservation Planning {#conservation-planning}
 
-Nature does not wait for certainty. Our lab translates the best available biodiversity evidence into spatial plans that partners can act on today — while staying honest about what we do not yet know.
+We translate the best available biodiversity evidence into spatial plans partners can act on, and we state plainly what remains uncertain.
 
 We combine more than 284 million plant occurrence records from the BIEN database with climate models, land-use scenarios, and range forecasts to answer the questions that matter most to conservation practitioners: _Where should we protect land? Which investments reduce risk the most? How does the answer change under different climate futures?_
 
@@ -117,17 +103,17 @@ Rather than producing a single "best" answer, we show how priorities shift acros
 
 ## Extinction Risk {#extinction-risk}
 
-The scale of the biodiversity crisis is not inevitable. Our research shows that the combination of ambitious climate action and strategic land conservation can cut projected extinction risk by more than half compared to a business-as-usual future.
+Our research shows that the combination of ambitious climate action and strategic land conservation can cut projected extinction risk by more than half compared to a business-as-usual future.
 
-That finding — [Hannah et al. 2020](https://www.researchgate.net/publication/339513215_30_land_conservation_and_climate_action_reduces_tropical_extinction_risk_by_more_than_50) — quantifies what is at stake: protecting 30% of the right land while holding warming to approximately 2°C could prevent the majority of projected climate-driven species losses in the tropics. The choice between those two futures is a political and financial one — and science can sharpen exactly what each path costs.
+That finding — [Hannah et al. 2020](https://doi.org/10.1111/ecog.05166) — quantifies what is at stake: protecting 30% of the right land while holding warming to approximately 2°C could prevent the majority of projected climate-driven species losses in the tropics. The choice between those two futures is a political and financial one — and science can sharpen exactly what each path costs.
 
-Our lab focuses on making extinction risk estimates credible and decision-ready:
+Our lab focuses on making extinction risk estimates credible and usable in decisions:
 
 - We forecast vulnerability for thousands of plant species across multiple climate scenarios, making uncertainty explicit rather than hiding it inside a single projection.
 - We identify which regions face compounding pressures — small ranges, rapid climate shifts, and limited existing protection — so that conservation effort can be targeted where it matters most.
 - We apply these frameworks to priority groups including cacti ([Pillet et al. 2022](https://www.nature.com/articles/s41477-022-01130-0)), tropical floras, and globally distributed plants, producing risk summaries that can be updated as new data and models arrive.
 
-The bottom line: extinction risk is not a fixed number. It is a policy variable — and we can show exactly how much it changes depending on the decisions made in the next decade.
+Extinction risk depends on policy: our models quantify how much it changes under the decisions made this decade.
 
 <figure class="field-photo">
   <img src="{{ '/assets/img/field/sefdp_lidar.jpg' | relative_url }}" alt="LiDAR survey of San Emilio Forest Dynamics Plot canopy structure" loading="lazy">
@@ -144,7 +130,7 @@ Working with global datasets and spatial prioritization tools, we ask: Which eco
 
 This work builds directly on partnerships with the SPARC initiative, the post-2020 Global Biodiversity Framework planning process ([Krieger et al. 2022](http://pure.iiasa.ac.at/id/eprint/17841/)), and remote-sensing-based assessments of protected-area effectiveness for climate mitigation ([Duncanson et al. 2023](https://www.nature.com/articles/s41467-023-38073-9)).
 
-Our goal is to give protected-area planners the same kind of scenario-aware, uncertainty-honest evidence that infrastructure planners routinely use for long-lived investments — because protected areas are exactly that.
+Our goal is to give protected-area planners evidence that is explicit about scenarios and uncertainty — the same standard infrastructure planners routinely apply to long-lived investments, because protected areas are exactly that.
 
 ---
 
@@ -161,7 +147,7 @@ Our goal is to give protected-area planners the same kind of scenario-aware, unc
 </li>
 
 <li style="border-left: 3px solid var(--global-theme-color); padding: 0.7rem 0 0.7rem 1.2rem; margin-bottom: 1.1rem;">
-<strong>Tropical extinction risk</strong> — <a href="https://www.researchgate.net/publication/339513215_30_land_conservation_and_climate_action_reduces_tropical_extinction_risk_by_more_than_50">Hannah et al. 2020</a> modeled that pairing ambitious climate mitigation (≈RCP 2.6) with 30% land conservation could reduce projected climate-driven range loss — a proxy for extinction risk — by more than 50% compared to a high-emission, low-protection baseline. Results are scenario-dependent and based on species distribution models that assume approximate climate equilibrium.
+<strong>Tropical extinction risk</strong> — <a href="https://doi.org/10.1111/ecog.05166">Hannah et al. 2020</a> modeled that pairing ambitious climate mitigation (≈RCP 2.6) with 30% land conservation could reduce projected climate-driven range loss — a proxy for extinction risk — by more than 50% compared to a high-emission, low-protection baseline. Results are scenario-dependent and based on species distribution models that assume approximate climate equilibrium.
 </li>
 
 <li style="border-left: 3px solid var(--global-theme-color); padding: 0.7rem 0 0.7rem 1.2rem; margin-bottom: 1.1rem;">

@@ -17,8 +17,6 @@ You do not need expertise in every area before joining the lab. We value curiosi
 
 ### How to get involved
 
-We work across field ecology, theory, data synthesis, and quantitative modeling. We welcome students and collaborators who are excited by any combination of those areas.
-
 - **Undergraduate students:** Explore independent research, field projects, coding, and data analysis.
 - **Graduate students:** Inquire early with a brief statement of research interests and relevant experience.
 - **Postdoctoral researchers:** Reach out with a project concept, timing, and fellowship or funding idea.
@@ -27,7 +25,7 @@ We work across field ecology, theory, data synthesis, and quantitative modeling.
 <div class="photo-pair">
 	<figure>
 		<img src="{{ '/assets/img/wordpress/dsc_3414.jpeg' | relative_url }}" alt="Andean ridgeline overlooking layered cloud-forest valleys during field sampling" loading="lazy">
-		<figcaption>Research training begins with ecological gradients that make climate, traits, and biodiversity legible in the field.</figcaption>
+		<figcaption>Elevational gradients let students see climate–trait relationships directly in the field.</figcaption>
 	</figure>
 	<figure>
 		<img src="{{ '/assets/img/wordpress/img_5090.jpeg' | relative_url }}" alt="Researchers measuring a tropical tree in a forest plot" loading="lazy">

@@ -1,0 +1,55 @@
+{
+  "skill": "alt-text-headings",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/news.md"
+  ],
+  "findings": [
+    {
+      "rule": "ALT-001-functional-image-redundant",
+      "wcag": "1.1.1 A",
+      "severity": "moderate",
+      "location": "_pages/news.md:34",
+      "summary": "Image inside a text link carried verbose alt duplicating the link title plus an editorial claim.",
+      "fix": "RESOLVED in this session: Made image decorative within the link: alt=\"\" (anchor already contains date, source, and full title).",
+      "component": "news-latest__item"
+    },
+    {
+      "rule": "ALT-002-image-text-mismatch",
+      "wcag": "1.1.1 A",
+      "severity": "moderate",
+      "location": "_pages/news.md:50",
+      "summary": "Feature image alt described silhouetted saguaros at orange sunset; served image shows sunlit golden-hour saguaros, trail, mountains, blue sky.",
+      "fix": "RESOLVED in this session: Replaced with alt matching the served image: 'A hiking trail winds through a forest of giant saguaro cacti lit by the sunset, with mountains and a clear blue sky behind'.",
+      "component": "news-feature"
+    },
+    {
+      "rule": "ALT-002-image-text-mismatch",
+      "wcag": "1.1.1 A",
+      "severity": "moderate",
+      "location": "_pages/news.md:58",
+      "summary": "WIRED card alt described sun-scorched cacti under intense light; served image shows dark silhouetted saguaros against clouded dusk sky.",
+      "fix": "RESOLVED in this session: Replaced with 'Saguaro cacti silhouetted against dark storm clouds at dusk'.",
+      "component": "news-card"
+    },
+    {
+      "rule": "ALT-003-terse-inconsistent-alt",
+      "wcag": "1.1.1 A",
+      "severity": "minor",
+      "location": "_pages/news.md:61",
+      "summary": "Demoted ScienceDaily card used terse alt 'Forest from above' while the identical image elsewhere uses 'Forest canopy viewed from above'.",
+      "fix": "RESOLVED in this session: Unified to 'Forest canopy viewed from above'.",
+      "component": "news-card"
+    }
+  ],
+  "passed": [
+    "All images in the changed region have alt attributes",
+    "IUCN card alt visually verified (bat at cactus flower at night); unverifiable 'white' flower descriptor removed",
+    "Heading hierarchy correct: layout h1, section h2, h3.news-title per feature/card; no skipped levels",
+    "No empty headings; headings contain links",
+    "No icon fonts, SVGs, or CSS background images conveying information in the changed content"
+  ],
+  "notes": [
+    "All new links use target=_blank rel=noopener with no new-window indication in accessible name \u2014 pre-existing site-wide pattern, not introduced by this change (3.2.5 is AAA).",
+    "Hotlinked images use onerror fallbacks; adjacent link text preserves meaning on image failure."
+  ]
+}

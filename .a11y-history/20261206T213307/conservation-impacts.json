@@ -1,0 +1,26 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/conservation-impacts.md"
+  ],
+  "findings": [
+    {
+      "rule": "MD-DASH-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/conservation-impacts.md:11",
+      "summary": "Em dashes in prose (16 locations).",
+      "fix": "DECLINED: no configured dash preference; site prose style.",
+      "evidence": "canopy \u2014 a living archive"
+    }
+  ],
+  "passed": [
+    "Domain 1",
+    "Domain 2",
+    "Domain 3",
+    "Domain 4",
+    "Domain 5",
+    "Domain 6",
+    "Domain 8"
+  ]
+}

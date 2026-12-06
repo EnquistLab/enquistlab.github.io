@@ -1,0 +1,35 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/people.md"
+  ],
+  "findings": [
+    {
+      "rule": "MD-HEADING-001",
+      "wcag": "1.3.1 A",
+      "severity": "moderate",
+      "location": "_pages/people.md:55",
+      "summary": "No Markdown H1.",
+      "fix": "RESOLVED-NO-CHANGE: layout supplies H1 from front-matter title.",
+      "evidence": "## Principal Investigator"
+    },
+    {
+      "rule": "MD-DASH-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/people.md:335,356",
+      "summary": "En dashes in year ranges.",
+      "fix": "DECLINED: en dash is correct typography for numeric ranges.",
+      "evidence": "2001\u20132009"
+    }
+  ],
+  "passed": [
+    "Domain 1",
+    "Domain 2",
+    "Domain 4",
+    "Domain 5",
+    "Domain 6",
+    "Domain 8",
+    "Domain 9"
+  ]
+}

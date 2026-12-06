@@ -29,6 +29,4 @@ As a lab, we strive to:
 
 We recognize that fieldwork, travel, caregiving, disability, finances, and immigration status can affect participation in research. Lab members are encouraged to discuss barriers and mentoring needs with Brian or another trusted University resource. Formal accommodations and reporting are handled through the appropriate [University of Arizona support and reporting resources](https://equity.arizona.edu/reporting).
 
-Building a considerate, welcoming, and accountable community is an ongoing responsibility shared by everyone in the lab.
-
 </div>

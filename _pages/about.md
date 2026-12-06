@@ -42,27 +42,13 @@ social: true
          loading="lazy">
   </a>
   <figcaption>
-    <em><a href="https://www.getty.edu/art/collection/object/103RJT" target="_blank" rel="noopener">The Entry of the Animals into Noah's Ark</a></em> — Jan Brueghel the Elder, 1613. Oil on panel, 54.6 × 83.8 cm. J. Paul Getty Museum, Los Angeles (92.PB.82). Public domain. Brueghel's encyclopaedic inventory — every known species arrayed from canopy to waterline, from the tropics of the Americas to the forests of northern Europe — is the earliest expression of what biodiversity science still seeks to do: observe, catalogue, and ultimately predict the distribution of life across scales and environments. The single tree at centre, organizing the assembly of species, is the same structure phylogenetic and trait-based ecology uses today.
+    <em><a href="https://www.getty.edu/art/collection/object/103RJT" target="_blank" rel="noopener">The Entry of the Animals into Noah's Ark</a></em> — Jan Brueghel the Elder, 1613. Oil on panel, J. Paul Getty Museum, Los Angeles (92.PB.82). Public domain. Brueghel's species-by-species inventory anticipates what biodiversity science still attempts: observe, catalogue, and predict the distribution of life.
   </figcaption>
 </figure>
 
 We study a central question: how do the form, function, and diversity of organisms scale up to shape ecosystems and the biosphere under rapid environmental change? Our work connects theory, field measurement, trait data, and predictive modeling to explain ecological patterns and forecast how biodiversity responds to a changing world.
 
-<div class="about-identity-facts" markdown="1">
-
-### Identity Facts
-
-- **Full name:** Brian J. Enquist
-- **Roles:** Professor of Ecology and Evolutionary Biology (University of Arizona); External Professor (Santa Fe Institute)
-- **Primary site:** [enquistlab.github.io](https://enquistlab.github.io/)
-- **ORCID:** [0000-0002-6124-7096](https://orcid.org/0000-0002-6124-7096)
-- **Google Scholar:** [mAbA6EoAAAAJ](https://scholar.google.com/citations?hl=en&user=mAbA6EoAAAAJ)
-
-</div>
-
-We live in a world of unprecedented climate and land-use change. A central goal of ecology and evolutionary biology is to understand the origin, maintenance, and fate of organismal form, function, and diversity — and then to predict how these processes scale up to influence ecosystem and biosphere function.
-
-The Macroecology Lab is an international network of broadly trained ecologists, botanists, physiologists, evolutionary biologists, macroecologists, and informaticians. We seek to discover general processes of how organisms (mainly plants, though we often stray into other systems) work and interact with each other and their environment. Our shared goal is to synthesize and build a more predictive biodiversity science. We work in tropical and temperate forests and high alpine ecosystems, using combinations of theoretical, computational, informatics, biophysical, trait-based, physiological, and ecophysiological approaches.
+The Macroecology Lab is an international network of ecologists, botanists, physiologists, evolutionary biologists, and informaticians. We work mainly on plants, in tropical and temperate forests and alpine ecosystems, combining theory, field physiology, trait data, and informatics.
 
 <div class="about-cta-grid">
   <a href="{{ '/research/' | relative_url }}" class="btn btn-primary btn-lg z-depth-0" role="button">Explore Research</a>
@@ -81,7 +67,7 @@ We test how allometric constraints shape growth, resource use, and ecosystem str
 
 ### Trait-Based Ecology
 
-We use [Trait Driver Theory](https://www.nature.com/articles/s41477-019-0506-6) to link trait distributions with community assembly, ecosystem function, and climate response. This includes field and synthesis tests of how trait means, variance, and skewness shift with temperature, water, and disturbance ([Enquist et al. 2015](https://www.sciencedirect.com/science/chapter/bookseries/pii/S0065250415000070); [Enquist et al. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/geb.12645)).
+We use [Trait Driver Theory](https://www.nature.com/articles/s41477-019-0506-6) to link trait distributions with community assembly, ecosystem function, and climate response. This includes field and synthesis tests of how trait means, variance, and skewness shift with temperature, water, and disturbance ([Enquist et al. 2015](https://doi.org/10.1016/bs.aecr.2015.02.001); [Enquist et al. 2017](https://doi.org/10.1111/geb.12645)).
 
 ### Biodiversity Informatics & Forecasting
 
@@ -89,7 +75,7 @@ We integrate occurrence, trait, and environmental data into reproducible forecas
 
 ---
 
-## What the Lab Actually Does
+## What we do
 
 - Measure tree growth, physiology, and mortality in tropical forests, alpine meadows, and long-term forest monitoring plots
 - Build and test scaling models that predict how organisms and ecosystems function across size, temperature, and environment
@@ -120,8 +106,6 @@ We integrate occurrence, trait, and environmental data into reproducible forecas
 - **Press and media coverage**: [Lab in the news]({{ '/news/' | relative_url }}) — media features, interviews, and public-facing coverage.
 - **Open and reproducible ecological science**: [OpenTraits](https://www.nature.com/articles/s41559-020-1109-6) standards for accessible trait data and transparent workflows.
 
-I am an elected Fellow of the American Association for the Advancement of Science (AAAS) and the Ecological Society of America (ESA).
-
 ![Field research and synthesis work across systems]({{ '/assets/img/wordpress/brian-enquist-feb2020-088.jpg' | relative_url }})
 
 For opportunities to work with the lab, see [Join Us]({{ '/join/' | relative_url }}).
@@ -132,4 +116,6 @@ For opportunities to work with the lab, see [Join Us]({{ '/join/' | relative_url
 Department of Ecology and Evolutionary Biology  
 Room 310, Biological Sciences West  
 1041 E. Lowell St., Tucson, AZ 85721  
-&#128222; (520) 626-3336 · [benquist@arizona.edu](mailto:benquist@arizona.edu) · [ORCID 0000-0002-6124-7096](https://orcid.org/0000-0002-6124-7096)
+&#128222; (520) 626-3336 · [benquist@arizona.edu](mailto:benquist@arizona.edu) · [ORCID 0000-0002-6124-7096](https://orcid.org/0000-0002-6124-7096) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=mAbA6EoAAAAJ)
+
+Brian Enquist is an elected Fellow of the American Association for the Advancement of Science (AAAS) and the Ecological Society of America (ESA).

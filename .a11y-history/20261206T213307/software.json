@@ -1,0 +1,62 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/software.md"
+  ],
+  "findings": [
+    {
+      "rule": "MD-HEADING-001",
+      "wcag": "1.3.1 A",
+      "severity": "moderate",
+      "location": "_pages/software.md:10",
+      "summary": "No Markdown H1.",
+      "fix": "RESOLVED-NO-CHANGE: layout supplies H1 from front-matter title.",
+      "evidence": "## Software & Open Data"
+    },
+    {
+      "rule": "MD-LINK-001",
+      "wcag": "2.4.4 A",
+      "severity": "moderate",
+      "location": "_pages/software.md:152",
+      "summary": "Bare DOI URL as link text in citation.",
+      "fix": "DECLINED: bare DOI link text is the site-wide academic citation convention; the surrounding citation text identifies the destination.",
+      "evidence": "https://doi.org/10.1111/2041-210X.12861"
+    },
+    {
+      "rule": "MD-COGNITIVE-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/software.md:139",
+      "summary": "Sentence over 40 words (BIEN description).",
+      "fix": "FIXED: split into two sentences.",
+      "evidence": "The BIEN project compiles..."
+    },
+    {
+      "rule": "MD-COGNITIVE-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/software.md:298,390",
+      "summary": "Long sentences in co2fluxtent and OTN descriptions.",
+      "fix": "DECLINED: pre-existing technical descriptions outside this edit's scope.",
+      "evidence": "Complements fluxible... / The Open Traits Network (OTN) is a global..."
+    },
+    {
+      "rule": "MD-DASH-001",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "location": "_pages/software.md:139,152,298,390",
+      "summary": "Em/en dashes in prose and ranges.",
+      "fix": "DECLINED: no configured dash preference; en dashes in page ranges and compound terms are correct typography.",
+      "evidence": "373\u2013379; concentration\u2013time"
+    }
+  ],
+  "passed": [
+    "Domain 2",
+    "Domain 3",
+    "Domain 4",
+    "Domain 5",
+    "Domain 6",
+    "Domain 8",
+    "Domain 9"
+  ]
+}

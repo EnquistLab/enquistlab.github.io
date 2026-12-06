@@ -1,0 +1,43 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/join.md"
+  ],
+  "findings": [
+    {
+      "rule": "MD-HEADING-001",
+      "wcag": "1.3.1 A",
+      "severity": "moderate",
+      "location": "_pages/join.md:12",
+      "summary": "No Markdown H1.",
+      "fix": "RESOLVED-NO-CHANGE: layout supplies H1 from front-matter title.",
+      "evidence": "## Join the Lab"
+    },
+    {
+      "rule": "MD-DASH-001",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "_pages/join.md:28",
+      "summary": "En dash in 'climate\u2013trait'.",
+      "fix": "DECLINED: correct typography for a compound relationship.",
+      "evidence": "climate\u2013trait"
+    },
+    {
+      "rule": "MD-PLAIN-001",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "_pages/join.md:85",
+      "summary": "Sentence over 40 words.",
+      "fix": "DECLINED: PI's own fellowship-interest statement; kept verbatim.",
+      "evidence": "I am especially interested in working with prospective fellows..."
+    }
+  ],
+  "passed": [
+    "Domain 1",
+    "Domain 2",
+    "Domain 4",
+    "Domain 5",
+    "Domain 6",
+    "Domain 8"
+  ]
+}

@@ -24,7 +24,9 @@ Teaching in the Enquist Lab spans formal university courses, international field
 
 ---
 
-### Current & Recent Courses {#courses}
+## Current & Recent Courses {#courses}
+
+The table below lists course numbers and titles for recent University of Arizona courses taught by the lab.
 
 | Course                                                   | Title                                            |
 | -------------------------------------------------------- | ------------------------------------------------ |
@@ -36,13 +38,13 @@ Teaching in the Enquist Lab spans formal university courses, international field
 
 ---
 
-### Plant Functional Trait Courses (PFTC) {#pftc}
+## Plant Functional Trait Courses (PFTC) {#pftc}
 
-The [Plant Functional Trait Courses](https://plantfunctionaltraitscourses.w.uib.no/) provide hands-on training in plant functional traits ecology within a real-life field research project setting. Students plan and execute a trait-based research project, collect and document plant functional trait data in the field, and explore these data using trait-based approaches within climate change research and ecosystem ecology. Field campaigns have taken place in **Norway, Colorado (USA), Peru, China**, and additional countries.
+The lab co-organizes the international [Plant Functional Trait Courses](https://plantfunctionaltraitscourses.w.uib.no/), in which students plan and execute trait-based field research projects along climate gradients. See [Field Sites]({{ '/field-sites/' | relative_url }}) for campaign locations and published course datasets.
 
 ---
 
-### Workshops & Short Courses {#workshops}
+## Workshops & Short Courses {#workshops}
 
 - **Integrating and Cleaning Biodiversity Data** — workflows to model ranges and merge ecological, phylogenetic, and trait information. Taught at the 2017 International Biogeography Society meeting, Tucson, AZ. [Course overview](https://tucson2017ibs.wordpress.com/workshops/integrating-and-cleaning-biodiversity-data-workflows-to-model-ranges-and-merge-associated-ecological-phylogenetic-and-trait-information/)
 
@@ -166,41 +168,41 @@ The [Plant Functional Trait Courses](https://plantfunctionaltraitscourses.w.uib.
 <ul class="materials-list">
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>#PlantBlindness: Why Plants Matter and Why We Study Traits</strong> — Enquist (2020). <a href="https://doi.org/10.6084/m9.figshare.12084966.v1" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>#PlantBlindness: Why Plants Matter and Why We Study Traits</strong> — Enquist (2020). <a href="https://doi.org/10.6084/m9.figshare.12084966.v1" target="_blank" rel="noopener">Slides: #PlantBlindness ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>Introduction to Trait-Based Ecology</strong> (updated) — Enquist (2020). <a href="https://doi.org/10.6084/m9.figshare.11704383.v1" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>Introduction to Trait-Based Ecology</strong> (updated) — Enquist (2020). <a href="https://doi.org/10.6084/m9.figshare.11704383.v1" target="_blank" rel="noopener">Slides: Intro to Trait-Based Ecology ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>Muy BIEN: Next Steps in a Global Workflow for Integrating Plant Botanical Observations</strong> — Enquist et al. (2018). <a href="https://doi.org/10.6084/m9.figshare.6983024.v1" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>Muy BIEN: Next Steps in a Global Workflow for Integrating Plant Botanical Observations</strong> — Enquist et al. (2018). <a href="https://doi.org/10.6084/m9.figshare.6983024.v1" target="_blank" rel="noopener">Slides: Muy BIEN ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>Trait Drivers Theory: Integrating and Scaling from Plant Form, Function &amp; Strategies to Ecosystems</strong> — Enquist &amp; Savage (2017). <a href="https://doi.org/10.6084/m9.figshare.5328004.v1" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>Trait Drivers Theory: Integrating and Scaling from Plant Form, Function &amp; Strategies to Ecosystems</strong> — Enquist &amp; Savage (2017). <a href="https://doi.org/10.6084/m9.figshare.5328004.v1" target="_blank" rel="noopener">Slides: Trait Drivers Theory ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>Introduction to Data Science &amp; Management: What They Don't (But Should) Teach You About the Scientific Method</strong> — Enquist (2016). <a href="https://figshare.com/articles/How_to_think_About_Your_Data_Introduction_to_Data_Science_Management_what_they_don_t_but_should_-_teach_you_about_the_scientific_method_/4251953" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>Introduction to Data Science &amp; Management: What They Don't (But Should) Teach You About the Scientific Method</strong> — Enquist (2016). <a href="https://figshare.com/articles/How_to_think_About_Your_Data_Introduction_to_Data_Science_Management_what_they_don_t_but_should_-_teach_you_about_the_scientific_method_/4251953" target="_blank" rel="noopener">Slides: Data Science &amp; Management ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>A Quick Introduction to Trait-Based Ecology</strong> — Enquist (2015). <a href="https://figshare.com/articles/A_quick_and_rough_introduction_to_trait_based_ecology/1396511" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>A Quick Introduction to Trait-Based Ecology</strong> — Enquist (2015). <a href="https://figshare.com/articles/A_quick_and_rough_introduction_to_trait_based_ecology/1396511" target="_blank" rel="noopener">Slides: Quick Intro to Trait-Based Ecology ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>Overview Lecture on Macroecology</strong> — Enquist (2014). <a href="https://figshare.com/articles/Overview_lecture_on_Macroecology/1247653" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>Overview Lecture on Macroecology</strong> — Enquist (2014). <a href="https://figshare.com/articles/Overview_lecture_on_Macroecology/1247653" target="_blank" rel="noopener">Slides: Macroecology Overview ↗</a></span>
   </li>
   <li>
     <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-    <span><strong>Introduction to Metabolic Scaling Theory: From Cells to Ecosystems</strong> — Enquist (2014). <a href="https://figshare.com/articles/Introduction_to_Metabolic_Scaling_Theory_From_cells_to_ecosystems/1275197" target="_blank" rel="noopener">Slides ↗</a></span>
+    <span><strong>Introduction to Metabolic Scaling Theory: From Cells to Ecosystems</strong> — Enquist (2014). <a href="https://figshare.com/articles/Introduction_to_Metabolic_Scaling_Theory_From_cells_to_ecosystems/1275197" target="_blank" rel="noopener">Slides: Metabolic Scaling Theory ↗</a></span>
   </li>
 </ul>
 
 ---
 
-### Resources for Students {#resources}
+## Resources for Students {#resources}
 
 - [BIEN R package](https://cran.r-project.org/package=BIEN)
 - [OpenTraits data standards](https://opentraits.org/)

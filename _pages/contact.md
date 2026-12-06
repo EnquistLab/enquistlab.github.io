@@ -9,7 +9,7 @@ nav_order: 8
 
 ## Contact
 
-The lab is based at the University of Arizona and works across tropical forests, alpine systems, trait courses, and biodiversity informatics collaborations. For research, training, data, or collaboration inquiries, the fastest route is still direct email.
+The lab is based at the University of Arizona and works across tropical forests, alpine systems, trait courses, and biodiversity informatics collaborations. For research, training, data, or collaboration inquiries, the fastest route is direct email.
 
 <div class="photo-pair">
 	<figure>
@@ -54,4 +54,4 @@ The lab is based at the University of Arizona and works across tropical forests,
 
 ## Opportunities
 
-For graduate student, postdoctoral, or visiting scholar inquiries, please include a brief statement of research interests and a CV in your initial email. See [Join Us]({{ '/join/' | relative_url }}) for current fit areas and application guidance.
+See [Join Us]({{ '/join/' | relative_url }}) for current fit areas and what to include in a first email.
