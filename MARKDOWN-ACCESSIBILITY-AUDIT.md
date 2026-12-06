@@ -9,18 +9,15 @@ What was audited, with what, and under which settings.
 | Field | Value |
 |---|---|
 | Date | 2026-12-06 |
-| Scope | 4 items |
+| Scope | 1 item |
 | Skills run | markdown-scanner |
 | Tooling | node v25.9.0, a11y-mcp-server 7.1.0 |
 | Scan configuration | defaults, no config file found |
-| Checks counted | 11 |
+| Checks counted | 10 |
 
 Audited:
 
-- `_pages/collaborators.md (post scope update)`
-- `_pages/conservation-impacts.md (post chip update)`
-- `_pages/research.md (post Tier1+2 rewrite)`
-- `_pages/software.md (post BIEN-global update)`
+- `_pages/research.md (post Phase A science corrections)`
 
 ## Executive summary
 
@@ -30,9 +27,9 @@ The headline numbers for this run.
 
 | Measure | Value |
 |---|---|
-| Score | 76 out of 100 |
-| Grade | C |
-| Findings | 8 |
+| Score | 92 out of 100 |
+| Grade | A |
+| Findings | 3 |
 | Blocking (critical plus serious) | 0 |
 | Verdict | Pass |
 
@@ -44,38 +41,33 @@ Counts by severity, highest impact first.
 |---|---:|---|
 | critical | 0 | Blocks a person from completing the task |
 | serious | 0 | Major barrier with a difficult workaround |
-| moderate | 5 | Real friction, workaround exists |
-| minor | 3 | Noticeable but rarely blocking |
+| moderate | 1 | Real friction, workaround exists |
+| minor | 2 | Noticeable but rarely blocking |
 
 ## Findings
 
-8 findings, ordered by severity then by rule.
+3 findings, ordered by severity then by rule.
 
-### Moderate (5)
-
-Each row names the rule, the criterion it fails, where it is, and what to change.
-
-| Rule | WCAG | Location | Problem | Fix |
-|---|---|---|---|---|
-| `MD-DASH-001` | n/a | _pages/conservation-impacts.md (16 locations) | Em dashes in prose. | DECLINED: no configured dash preference; site prose style; not a WCAG AA failure. |
-| `MD-EMOJI-REMOVE` | n/a | _pages/software.md:170,176,182 | Decorative play symbols in app links. | FIXED: removed the three leading play symbols per the chosen emoji-remove mode. |
-| `MD-HEADING-001` | 1.3.1 A | _pages/collaborators.md:9 | No Markdown H1. | RESOLVED-NO-CHANGE: template supplies H1. |
-| `MD-HEADING-003` | 1.3.1 A | _pages/research.md:10 | No Markdown H1. | RESOLVED-NO-CHANGE: template supplies H1 from front-matter title. |
-| `MD-HEADING-NO-H1` | 1.3.1 A | _pages/software.md:10 | No Markdown H1. | RESOLVED-NO-CHANGE: template supplies H1. |
-
-### Minor (3)
+### Moderate (1)
 
 Each row names the rule, the criterion it fails, where it is, and what to change.
 
 | Rule | WCAG | Location | Problem | Fix |
 |---|---|---|---|---|
-| `MD-LANG-001` | n/a | multiple | Several paragraphs over 40 words. | DECLINED: multi-sentence paragraphs within readable bounds; advisory only. |
-| `MD-PLAIN-002` | n/a | _pages/collaborators.md:25 | SPARC sentence ~58 words. | FIXED: trailing clause merged; sentence shortened. |
-| `MD-PLAIN-002` | n/a | _pages/research.md:66 | Theory-section lead sentence over 40 words; MST/TDT jargon at first use. | DECLINED: pre-existing sentence; both theories are defined in detail immediately below. |
+| `MD-HEADING-001` | 1.3.1 A | _pages/research.md:10 | No Markdown H1. | RESOLVED-NO-CHANGE: al-folio layout supplies H1 from front-matter title. |
+
+### Minor (2)
+
+Each row names the rule, the criterion it fails, where it is, and what to change.
+
+| Rule | WCAG | Location | Problem | Fix |
+|---|---|---|---|---|
+| `MD-PLAIN-001` | n/a | _pages/research.md:477 | Transplant sentence over 40 words. | DECLINED: pre-existing sentence outside Phase A scope; queued for the Phase B restructure. |
+| `MD-PLAIN-002` | n/a | _pages/research.md:420 | SDMs allegedly unexpanded at first use. | FALSE POSITIVE: 'species distribution models (SDMs)' is expanded at line 173, before this use. |
 
 ## Remediation priorities
 
-The remaining 8 moderate and minor findings can follow in normal work.
+The remaining 3 moderate and minor findings can follow in normal work.
 
 ## Delta tracking
 
@@ -83,20 +75,18 @@ Movement since the previous report.
 
 | Change | Count |
 |---|---:|
-| Fixed | 36 |
-| New | 8 |
+| Fixed | 8 |
+| New | 3 |
 | Persistent | 0 |
 | Regressed | 0 |
 
-Score moved from 72 to 76.
+Score moved from 76 to 92.
 
 ## What passed
 
-3 checks ran and found nothing.
+1 checks ran and found nothing.
 
-- Domains 1,2,4,5,6,8 pass
-- Domains 1,2,4,6,8,9 pass
-- Domains 1-6, 8, 9 pass post-rewrite
+- Domains 1,2,4,5,6,7,8 pass post Phase A
 
 ## Next steps
 
@@ -116,80 +106,29 @@ The merged findings, embedded so the next run can compute a delta without parsin
     "markdown-scanner"
   ],
   "scope": [
-    "_pages/collaborators.md (post scope update)",
-    "_pages/conservation-impacts.md (post chip update)",
-    "_pages/research.md (post Tier1+2 rewrite)",
-    "_pages/software.md (post BIEN-global update)"
+    "_pages/research.md (post Phase A science corrections)"
   ],
   "findings": [
-    {
-      "rule": "MD-DASH-001",
-      "wcag": "n/a",
-      "severity": "moderate",
-      "location": "_pages/conservation-impacts.md (16 locations)",
-      "summary": "Em dashes in prose.",
-      "fix": "DECLINED: no configured dash preference; site prose style; not a WCAG AA failure.",
-      "evidence": "various",
-      "foundBy": [
-        "markdown-scanner"
-      ]
-    },
-    {
-      "rule": "MD-EMOJI-REMOVE",
-      "wcag": "n/a",
-      "severity": "moderate",
-      "location": "_pages/software.md:170,176,182",
-      "summary": "Decorative play symbols in app links.",
-      "fix": "FIXED: removed the three leading play symbols per the chosen emoji-remove mode.",
-      "evidence": "BIEN Species Explorer / Traits Explorer / Data Loader",
-      "foundBy": [
-        "markdown-scanner"
-      ]
-    },
     {
       "rule": "MD-HEADING-001",
       "wcag": "1.3.1 A",
       "severity": "moderate",
-      "location": "_pages/collaborators.md:9",
-      "summary": "No Markdown H1.",
-      "fix": "RESOLVED-NO-CHANGE: template supplies H1.",
-      "evidence": "## Collaborations & Initiatives",
-      "foundBy": [
-        "markdown-scanner"
-      ]
-    },
-    {
-      "rule": "MD-HEADING-003",
-      "wcag": "1.3.1 A",
-      "severity": "moderate",
       "location": "_pages/research.md:10",
       "summary": "No Markdown H1.",
-      "fix": "RESOLVED-NO-CHANGE: template supplies H1 from front-matter title.",
+      "fix": "RESOLVED-NO-CHANGE: al-folio layout supplies H1 from front-matter title.",
       "evidence": "## Research Program",
       "foundBy": [
         "markdown-scanner"
       ]
     },
     {
-      "rule": "MD-HEADING-NO-H1",
-      "wcag": "1.3.1 A",
-      "severity": "moderate",
-      "location": "_pages/software.md:10",
-      "summary": "No Markdown H1.",
-      "fix": "RESOLVED-NO-CHANGE: template supplies H1.",
-      "evidence": "## Software & Open Data",
-      "foundBy": [
-        "markdown-scanner"
-      ]
-    },
-    {
-      "rule": "MD-LANG-001",
+      "rule": "MD-PLAIN-001",
       "wcag": "n/a",
       "severity": "minor",
-      "location": "multiple",
-      "summary": "Several paragraphs over 40 words.",
-      "fix": "DECLINED: multi-sentence paragraphs within readable bounds; advisory only.",
-      "evidence": "various",
+      "location": "_pages/research.md:477",
+      "summary": "Transplant sentence over 40 words.",
+      "fix": "DECLINED: pre-existing sentence outside Phase A scope; queued for the Phase B restructure.",
+      "evidence": "Beginning in 2017, intact 0.5 m2 meadow turf blocks...",
       "foundBy": [
         "markdown-scanner"
       ]
@@ -198,44 +137,30 @@ The merged findings, embedded so the next run can compute a delta without parsin
       "rule": "MD-PLAIN-002",
       "wcag": "n/a",
       "severity": "minor",
-      "location": "_pages/collaborators.md:25",
-      "summary": "SPARC sentence ~58 words.",
-      "fix": "FIXED: trailing clause merged; sentence shortened.",
-      "evidence": "SPARC description",
-      "foundBy": [
-        "markdown-scanner"
-      ]
-    },
-    {
-      "rule": "MD-PLAIN-002",
-      "wcag": "n/a",
-      "severity": "minor",
-      "location": "_pages/research.md:66",
-      "summary": "Theory-section lead sentence over 40 words; MST/TDT jargon at first use.",
-      "fix": "DECLINED: pre-existing sentence; both theories are defined in detail immediately below.",
-      "evidence": "The lab's empirical programs are grounded in two interconnected theoretical frameworks...",
+      "location": "_pages/research.md:420",
+      "summary": "SDMs allegedly unexpanded at first use.",
+      "fix": "FALSE POSITIVE: 'species distribution models (SDMs)' is expanded at line 173, before this use.",
+      "evidence": "correlative SDMs",
       "foundBy": [
         "markdown-scanner"
       ]
     }
   ],
   "passed": [
-    "Domains 1,2,4,5,6,8 pass",
-    "Domains 1,2,4,6,8,9 pass",
-    "Domains 1-6, 8, 9 pass post-rewrite"
+    "Domains 1,2,4,5,6,7,8 pass post Phase A"
   ],
   "notes": [],
   "counts": {
     "critical": 0,
     "serious": 0,
-    "moderate": 5,
-    "minor": 3
+    "moderate": 1,
+    "minor": 2
   },
   "components": [],
-  "score": 76,
-  "grade": "C",
-  "penalty": 13,
-  "checks": 11,
+  "score": 92,
+  "grade": "A",
+  "penalty": 4,
+  "checks": 10,
   "generated": "2026-12-06",
   "template": "markdown"
 }

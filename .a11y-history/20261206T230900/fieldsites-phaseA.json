@@ -1,0 +1,20 @@
+{
+  "skill": "markdown-scanner",
+  "scope": [
+    "_pages/field-sites.md (post Phase A)"
+  ],
+  "findings": [
+    {
+      "rule": "NOTE",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "_pages/field-sites.md",
+      "summary": "Scanner dispatch failed (subagent quota, HTTP 402). Phase A changes to this file are citation-string swaps only (Bektas\u2192Bekta\u015f, 2024\u21922026, publisher DOI links, SEFDP phrasing) on lines cleared by the 2026-12-06 full scan; no headings, images, tables, anchors, or link-text structures were altered.",
+      "fix": "ACCEPTED-WITH-NOTE: manual diff review in lieu of scanner; rescan at next substantive edit.",
+      "evidence": "git diff limited to citation strings"
+    }
+  ],
+  "passed": [
+    "Prior full scan (20261206T213307) covers unchanged structure"
+  ]
+}

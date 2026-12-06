@@ -15,7 +15,7 @@ The lab works in many places around the globe, but much of our fieldwork concent
 
 ### (1) San Emilio Forest Dynamics Plot (SEFDP)
 
-We organize a long-term forest dynamics plot in Santa Rosa National Park, Área de Conservación Guanacaste — among the oldest and largest tropical forest dynamics plots in the New World, now part of the [ForestGEO global forest network](https://forestgeo.si.edu/sites/san-emilio).
+We organize a long-term forest dynamics plot in Santa Rosa National Park, Área de Conservación Guanacaste — censused since 1976, a nearly 50-year record — now part of the [ForestGEO global forest network](https://forestgeo.si.edu/sites/san-emilio).
 
 The SEFDP was originally censused in 1976 by George Stevens and Stephen Hubbell. All woody stems ≥ 3 cm diameter within a ~15 ha plot were measured and mapped. The plot was recensused in 1995–96, again in 2006–07, and most recently in a full resurvey in 2019–2021 (ForestGEO protocols, stems ≥ 1 cm). The plot contains approximately 50,000 individual trees of ~200 woody species. Research focuses on tree population dynamics, trait-based and ecophysiological approaches, and the influence of local soil and climate on forest change over nearly 50 years.
 
@@ -59,16 +59,16 @@ Since 2003 we have been monitoring ecosystem carbon fluxes, species composition 
 
 The [RMBL Climate Change Experiment](https://rmblclimatechangeexperiment.wordpress.com/) is a whole-community transplant experiment in the East River watershed near Crested Butte, Colorado. Beginning in 2017, intact 0.5 m² meadow turf blocks (plants plus soils) were moved up and down a ~400 m elevational gradient in Washington Gulch to simulate rapid climate shifts under controlled field conditions. This design allows direct tests of both climatic and biotic controls on plant communities by exposing intact community structure to warmer or cooler environments. Research integrates functional trait measurements, carbon and water fluxes, and species cover/height tracking to quantify community and ecosystem responses.
 
-The RMBL experiment is part of the broader [**TransPlant Network**](https://billurbektas.shinyapps.io/transplantshiny-1/), described in [Bektas et al. (2024, _Ecography_)](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07378). The network coordinates 22 elevation gradients across 20 mountainous regions of the Northern Hemisphere. Across the network, whole plant communities (vegetation "turfs" or monoliths, including soil) have been transplanted to lower elevations to simulate the effects of climate warming. The basic design involves moving turfs from a higher, cooler origin site to a lower, warmer destination site, providing experimental warming treatments that complement passive warming approaches. Sites span high-latitude and high-altitude systems from Scandinavia to China to the Rocky Mountains, capturing a wide range of background climates and plant community types (see Fig. 1 below). The network enables rigorous tests of how climate warming restructures plant functional diversity, community composition, productivity, and ecosystem carbon balance across contrasting ecological contexts.
+The RMBL experiment is part of the broader [**TransPlant Network**](https://billurbektas.shinyapps.io/transplantshiny-1/), analyzed in [Bektaş et al. (2026, _Ecography_)](https://doi.org/10.1111/ecog.07378). The network coordinates 22 elevation gradients across 20 mountainous regions of the Northern Hemisphere. Across the network, whole plant communities (vegetation "turfs" or monoliths, including soil) have been transplanted to lower elevations to simulate the effects of climate warming. The basic design involves moving turfs from a higher, cooler origin site to a lower, warmer destination site, providing experimental warming treatments that complement passive warming approaches. Sites span high-latitude and high-altitude systems from Scandinavia to China to the Rocky Mountains, capturing a wide range of background climates and plant community types (see Fig. 1 below). The network enables rigorous tests of how climate warming restructures plant functional diversity, community composition, productivity, and ecosystem carbon balance across contrasting ecological contexts.
 
 TransPlant network data and experiment-specific results can be visualized on the dedicated Shiny app: [**billurbektas.shinyapps.io/transplantshiny-1**](https://billurbektas.shinyapps.io/transplantshiny-1/).
 
 <div style="text-align:center;margin:1.2rem 0;">
   <img src="https://nsojournals.onlinelibrary.wiley.com/cms/asset/27238c80-37d0-43de-b0e4-198d4d6c9b27/ecog13236-fig-0002-m.jpg"
-       alt="TransPlant network — 22 elevation gradients across the Northern Hemisphere (Bektas et al. 2024, Ecography Fig. 2)"
+       alt="TransPlant network — 22 elevation gradients across the Northern Hemisphere (Bektaş et al. 2026, Ecography Fig. 2)"
        style="max-width:100%;border-radius:4px;">
   <p style="font-size:0.82rem;color:var(--global-text-color-light,#888);margin-top:0.4rem;">
-    <strong>Fig. 1.</strong> The TransPlant Network: 22 elevation gradients across 20 mountainous regions of the Northern Hemisphere (A), and climatic position of origin (triangles) vs. destination (circles) sites in summer temperature — annual PET space (B). Panel colors indicate gradient; arrows show the direction of transplantation. Source: <a href="https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07378" target="_blank" rel="noopener">Bektas et al. 2024, <em>Ecography</em></a>.
+    <strong>Fig. 1.</strong> The TransPlant Network: 22 elevation gradients across 20 mountainous regions of the Northern Hemisphere (A), and climatic position of origin (triangles) vs. destination (circles) sites in summer temperature — annual PET space (B). Panel colors indicate gradient; arrows show the direction of transplantation. Source: <a href="https://doi.org/10.1111/ecog.07378" target="_blank" rel="noopener">Bektaş et al. 2026, <em>Ecography</em></a>.
   </p>
 </div>
 
@@ -76,7 +76,7 @@ Project details:
 
 - [RMBL Experiment Home](https://rmblclimatechangeexperiment.wordpress.com/)
 - [TransPlant Shiny App](https://billurbektas.shinyapps.io/transplantshiny-1/)
-- [Bektas et al. 2024, _Ecography_ — TransPlant Network Paper](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.07378)
+- [Bektaş et al. 2026, _Ecography_ — TransPlant Network paper](https://doi.org/10.1111/ecog.07378)
 
 <div class="photo-pair" id="transplant-photo-pair">
   <figure>
