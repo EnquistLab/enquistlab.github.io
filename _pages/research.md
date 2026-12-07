@@ -243,6 +243,7 @@ range  <- BIEN_ranges_load_species("Populus tremuloides")
 ```
 
 Full docs: [BIEN vignette](https://cran.r-project.org/web/packages/BIEN/vignettes/BIEN.html) · citation: [Maitner et al. 2018](https://doi.org/10.1111/2041-210X.12861)
+
 </div>
 </details>
 
@@ -259,6 +260,7 @@ Full docs: [BIEN vignette](https://cran.r-project.org/web/packages/BIEN/vignette
 We integrate theory, traits, biodiversity data, and climate information to forecast species distributions, extinction risk, and ecosystem functioning. Screening the global tree flora, 17,393 of 32,090 assessed species were exposed to increasing anthropogenic threats over 2000–2020 ([Boonman et al. 2024](https://doi.org/10.1038/s41467-023-44321-9)), and 32,089 species face projected exposure to currently unoccupied climate zones by 2100 ([Boonman et al. 2025](https://doi.org/10.1073/pnas.2420059122)). For cacti, 60% of 408 assessed species are projected to lose favourable climate ([Pillet et al. 2022](https://doi.org/10.1038/s41477-022-01130-0)); explicitly adding severe drought raises the share losing suitable area from 58–61% to 69–72% ([Pillet et al. 2026](https://doi.org/10.1038/s41586-026-11265-1)) — forecasting must capture climatic extremes, not just means.
 
 Projections are conditional: we flag extrapolation beyond training climates (MESS surfaces), screen occurrences with [occTest](https://doi.org/10.1111/geb.13847) (which flags rather than removes records), and report uncertainty explicitly. This work supports conservation planning through [SPARC and partners]({{ '/conservation-impacts/' | relative_url }}).
+
 </div>
 <p class="theme-editorial__pubs">Selected publications — <a href="https://doi.org/10.1038/s41586-026-11265-1">Pillet et al. 2026</a> · <a href="https://doi.org/10.1038/s41467-023-44321-9">Boonman et al. 2024</a> · <a href="https://doi.org/10.1073/pnas.2420059122">Boonman et al. 2025</a> · <a href="https://doi.org/10.1111/ecog.05166">Hannah et al. 2020</a></p>
 
