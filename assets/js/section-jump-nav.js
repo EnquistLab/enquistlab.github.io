@@ -11,7 +11,7 @@
   const getEligibleHeadings = (node) =>
     [...node.querySelectorAll("h2, h3")].filter((el) => {
       if (!el.textContent || !el.textContent.trim()) return false;
-      if (el.closest(".home-cards, .team-grid, .resource-link-grid")) return false;
+      if (el.closest(".home-cards, .team-grid, .resource-link-grid, .jump-nav-skip")) return false;
       return true;
     });
 
