@@ -2606,7 +2606,7 @@ html[data-theme="dark"] {
 /* ---- Hero ---- */
 .research-hero {
   position: relative;
-  min-height: 72vh;
+  min-height: min(72svh, 34rem);
   display: flex;
   align-items: flex-end;
   background: var(--lb-forest);
@@ -2843,6 +2843,10 @@ html[data-theme="dark"] {
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--lb-cream);
+
+    li {
+      color: var(--lb-cream);
+    }
   }
   &__panel {
     max-width: 42rem;
@@ -2974,19 +2978,20 @@ html[data-theme="dark"] {
     margin-top: 1rem;
   }
   &__media {
+    margin: 0 0 1rem;
     img {
       border-radius: 6px;
       width: 100%;
-      max-height: 24rem;
-      object-fit: cover;
-    }
-    figure {
-      margin: 0 0 1rem;
+      height: auto;
     }
     figcaption {
       font-size: 0.82rem;
       color: var(--global-text-color-light);
       margin-top: 0.4rem;
+    }
+    &--photo img {
+      max-height: 24rem;
+      object-fit: cover;
     }
   }
   @media (max-width: 760px) {
