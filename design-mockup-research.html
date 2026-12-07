@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Design mockup — Enquist Lab Research: The Living Biosphere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --forest: #183d32;
+        --sage: #477b70;
+        --ochre: #b38b50;
+        --ochre-dark: #8a6633;
+        --ochre-light: #d4a96a;
+        --limestone: #f5f3ed;
+        --charcoal: #20292d;
+        --serif: "Source Serif 4", Georgia, serif;
+        --sans: "Source Sans 3", -apple-system, "Segoe UI", sans-serif;
+        --measure: 70ch;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--limestone);
+        color: var(--charcoal);
+        font-family: var(--sans);
+        font-size: 1.0625rem;
+        line-height: 1.65;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        color: var(--forest);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+      a:hover {
+        color: var(--sage);
+      }
+      :focus-visible {
+        outline: 3px solid var(--ochre);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+      }
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        background: var(--forest);
+        color: #fff;
+        padding: 0.6rem 1rem;
+        z-index: 999;
+        text-decoration: none;
+      }
+      .skip-link:focus {
+        left: 0.5rem;
+        top: 0.5rem;
+      }
+      .wrap {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 0 1.25rem;
+      }
+      .kicker {
+        font-family: var(--sans);
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      /* ---------- Mockup banner ---------- */
+      .mock-note {
+        background: var(--charcoal);
+        color: var(--limestone);
+        font-size: 0.85rem;
+        text-align: center;
+        padding: 0.45rem 1rem;
+      }
+      .mock-note a {
+        color: var(--limestone);
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative;
+        min-height: 88vh;
+        display: flex;
+        align-items: flex-end;
+        background: var(--forest);
+      }
+      .hero__img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0.55;
+      }
+      .hero__scrim {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(24, 61, 50, 0.25) 0%, rgba(24, 61, 50, 0.88) 78%);
+      }
+      .hero__content {
+        position: relative;
+        padding: 4rem 0 3.5rem;
+        color: var(--limestone);
+        width: 100%;
+      }
+      .hero .kicker {
+        color: var(--ochre-light);
+      }
+      .hero h1 {
+        font-size: clamp(2.1rem, 5.2vw, 3.6rem);
+        font-weight: 700;
+        max-width: 21ch;
+        margin: 0.6rem 0 0.8rem;
+        color: #fff;
+      }
+      .hero__dek {
+        font-family: var(--serif);
+        font-size: clamp(1.1rem, 2.2vw, 1.4rem);
+        max-width: 46ch;
+        margin: 0 0 1.6rem;
+        color: var(--limestone);
+      }
+      .hero__ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+      .btn {
+        display: inline-block;
+        font-weight: 700;
+        font-size: 0.95rem;
+        text-decoration: none;
+        padding: 0.7rem 1.3rem;
+        border-radius: 3px;
+        min-height: 44px;
+      }
+      .btn--solid {
+        background: var(--ochre);
+        color: var(--charcoal);
+      }
+      .btn--solid:hover {
+        background: #c69c61;
+        color: var(--charcoal);
+      }
+      .btn--ghost {
+        border: 2px solid var(--limestone);
+        color: #fff;
+      }
+      .btn--ghost:hover {
+        background: rgba(245, 243, 237, 0.15);
+        color: #fff;
+      }
+
+      /* ---------- Intro ---------- */
+      .intro {
+        padding: 3.5rem 0 1rem;
+      }
+      .intro p {
+        font-family: var(--serif);
+        font-size: 1.2rem;
+        max-width: var(--measure);
+        margin: 0 auto 1rem;
+      }
+
+      /* ---------- Architecture diagram (conceptual nav) ---------- */
+      .arch {
+        max-width: 46rem;
+        margin: 2.5rem auto 0;
+        text-align: center;
+      }
+      .arch__tiers {
+        list-style: none;
+        margin: 1.2rem 0 0;
+        padding: 0;
+      }
+      .arch__tier + .arch__tier::before {
+        content: "";
+        display: block;
+        width: 2px;
+        height: 1.3rem;
+        margin: 0.55rem auto;
+        background: var(--sage);
+      }
+      .arch__label {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #55504a;
+        margin: 0 0 0.45rem;
+      }
+      .arch__nodes {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.55rem;
+      }
+      .arch__node {
+        display: inline-block;
+        padding: 0.55rem 1rem;
+        min-height: 44px;
+        border-radius: 4px;
+        border: 1.5px solid var(--forest);
+        background: #fff;
+        color: var(--forest);
+        font-weight: 600;
+        font-size: 0.95rem;
+        text-decoration: none;
+      }
+      .arch__node:hover {
+        background: var(--forest);
+        color: var(--limestone);
+      }
+      .arch__node--goal {
+        background: var(--forest);
+        color: var(--limestone);
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        padding: 0.9rem 1.5rem;
+      }
+      .arch__node--goal:hover {
+        background: var(--sage);
+        border-color: var(--sage);
+        color: #fff;
+      }
+      .arch__chip {
+        display: inline-block;
+        padding: 0.55rem 0.5rem;
+        color: #55504a;
+        font-size: 0.9rem;
+      }
+      .arch__caption {
+        font-size: 0.85rem;
+        color: #55504a;
+        margin-top: 1rem;
+        max-width: 46rem;
+      }
+      @media (max-width: 520px) {
+        .arch__nodes {
+          flex-direction: column;
+          align-items: stretch;
+        }
+      }
+
+      /* ---------- Scale explorer ---------- */
+      .scales {
+        background: var(--forest);
+        color: var(--limestone);
+        margin-top: 3.5rem;
+        padding: 3.5rem 0 4rem;
+      }
+      .scales .kicker {
+        color: var(--ochre-light);
+      }
+      .scales h2 {
+        color: #fff;
+        font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+        margin: 0.4rem 0 0.5rem;
+      }
+      .scales__sub {
+        max-width: 52ch;
+        color: var(--limestone);
+        margin: 0 0 2rem;
+      }
+      .scales__dots {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        max-width: 44rem;
+        margin: 0 auto 0.4rem;
+        min-height: 72px;
+      }
+      .scales__dot {
+        border-radius: 50%;
+        background: var(--sage);
+        border: 2px solid var(--limestone);
+        opacity: 0.55;
+        flex: none;
+      }
+      .scales__dot[data-on] {
+        background: var(--ochre);
+        opacity: 1;
+      }
+      .scales__slider {
+        display: block;
+        width: 100%;
+        max-width: 44rem;
+        margin: 0 auto;
+        accent-color: var(--ochre);
+        min-height: 44px;
+      }
+      .scales__ticks {
+        display: flex;
+        justify-content: space-between;
+        max-width: 44rem;
+        margin: 0.2rem auto 1.6rem;
+        padding: 0;
+        list-style: none;
+        font-size: 0.72rem;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--limestone);
+      }
+      .scales__panel {
+        max-width: 44rem;
+        margin: 0 auto;
+        background: rgba(245, 243, 237, 0.07);
+        border-left: 3px solid var(--ochre);
+        padding: 1.2rem 1.4rem;
+        border-radius: 0 6px 6px 0;
+      }
+      .scales__panel h3 {
+        font-size: 1.5rem;
+        margin: 0 0 0.3rem;
+        color: #fff;
+      }
+      .scales__panel p {
+        margin: 0 0 0.5rem;
+      }
+      .scales__panel a {
+        color: #fff;
+      }
+      .scales__conn {
+        font-size: 0.85rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ochre-light);
+        font-weight: 700;
+      }
+      @media (max-width: 520px) {
+        .scales__ticks li:nth-child(even) {
+          visibility: hidden;
+        }
+      }
+
+      /* ---------- Discoveries ---------- */
+      .disc {
+        padding: 3.5rem 0 1rem;
+      }
+      .disc h2 {
+        text-align: center;
+        font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+        margin: 0 0 0.4rem;
+      }
+      .disc__sub {
+        text-align: center;
+        color: #55504a;
+        margin: 0 0 2.2rem;
+      }
+      .disc__grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+        gap: 1.4rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .disc__card {
+        background: #fff;
+        border-radius: 6px;
+        overflow: hidden;
+        border: 1px solid #ddd8ce;
+        display: flex;
+        flex-direction: column;
+      }
+      .disc__card img {
+        height: 11rem;
+        width: 100%;
+        object-fit: cover;
+      }
+      .disc__body {
+        padding: 1.1rem 1.25rem 1.3rem;
+      }
+      .disc__tag {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--sage);
+      }
+      .disc__num {
+        display: block;
+        font-family: var(--serif);
+        font-weight: 700;
+        color: var(--forest);
+        font-size: clamp(2rem, 4vw, 2.6rem);
+        line-height: 1.05;
+        margin: 0.35rem 0;
+        font-variant-numeric: tabular-nums;
+      }
+      .disc__body p {
+        margin: 0 0 0.7rem;
+        font-size: 0.95rem;
+      }
+      .disc__cite {
+        font-size: 0.85rem;
+      }
+
+      /* ---------- Editorial themes ---------- */
+      .themes {
+        padding: 3rem 0;
+      }
+      .theme {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 2.5rem;
+        align-items: center;
+        padding: 3rem 0;
+        border-top: 1px solid #ddd8ce;
+      }
+      .theme:nth-of-type(even) {
+        grid-template-columns: 0.9fr 1.1fr;
+      }
+      .theme:nth-of-type(even) .theme__media {
+        order: -1;
+      }
+      .theme__num {
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: var(--ochre-dark);
+        text-transform: uppercase;
+      }
+      .theme h2 {
+        font-size: clamp(1.5rem, 3vw, 2.1rem);
+        margin: 0.4rem 0 0.8rem;
+      }
+      .theme p {
+        max-width: var(--measure);
+        margin: 0 0 0.8rem;
+      }
+      .theme__pubs {
+        font-size: 0.9rem;
+        color: #55504a;
+        border-left: 3px solid var(--sage);
+        padding-left: 0.8rem;
+      }
+      .theme__media img {
+        border-radius: 6px;
+        width: 100%;
+        height: 100%;
+        max-height: 22rem;
+        object-fit: cover;
+      }
+      .theme__media figcaption {
+        font-size: 0.82rem;
+        color: #55504a;
+        margin-top: 0.45rem;
+      }
+      @media (max-width: 760px) {
+        .theme,
+        .theme:nth-of-type(even) {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+        }
+        .theme:nth-of-type(even) .theme__media {
+          order: 0;
+        }
+      }
+
+      /* ---------- BIEN band ---------- */
+      .bien {
+        background: var(--charcoal);
+        color: var(--limestone);
+        padding: 3.5rem 0 4rem;
+      }
+      .bien .kicker {
+        color: var(--ochre-light);
+      }
+      .bien h2 {
+        color: #fff;
+        font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+        margin: 0.4rem 0 0.6rem;
+      }
+      .bien__lede {
+        max-width: 56ch;
+        margin: 0 0 2rem;
+      }
+      .bien__stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+        gap: 1.4rem;
+        list-style: none;
+        margin: 0 0 1rem;
+        padding: 0;
+        text-align: center;
+      }
+      .bien__num {
+        display: block;
+        font-family: var(--serif);
+        font-weight: 600;
+        color: var(--ochre);
+        font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+        line-height: 1.05;
+        font-variant-numeric: tabular-nums;
+      }
+      .bien__label {
+        display: block;
+        font-size: 0.8rem;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: var(--limestone);
+        margin-top: 0.3rem;
+      }
+      .bien__src {
+        font-size: 0.85rem;
+        color: var(--limestone);
+        text-align: center;
+        margin: 0 0 2rem;
+      }
+      .bien__src a {
+        color: var(--limestone);
+      }
+      .bien__launch {
+        text-align: center;
+      }
+      .bien__frame-wrap {
+        margin-top: 1.5rem;
+      }
+      .bien__frame-wrap iframe {
+        width: 100%;
+        height: min(70vh, 640px);
+        border: 1px solid var(--sage);
+        border-radius: 6px;
+        background: #fff;
+      }
+
+      /* ---------- Footer ---------- */
+      .foot {
+        padding: 2.5rem 0 3rem;
+        font-size: 0.88rem;
+        color: #55504a;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <p class="mock-note">
+      <strong>Design mockup</strong> — "The Living Biosphere" direction for the research page. Not linked from site navigation; images and copy are
+      placeholders drawn from the live site.
+    </p>
+
+    <header class="hero">
+      <img
+        class="hero__img"
+        src="/assets/img/field/field_opening.jpeg"
+        alt="Snow-covered mountain peaks above vegetated slopes under moving clouds"
+      />
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__content wrap">
+        <p class="kicker">Enquist Lab · Research</p>
+        <h1>Toward a predictive science of the biosphere</h1>
+        <p class="hero__dek">Understanding the general principles that govern biological form, function, and diversity — from cells to the planet.</p>
+        <p class="hero__ctas">
+          <a class="btn btn--solid" href="#architecture">Explore our research ↓</a>
+          <a class="btn btn--ghost" href="https://enquistlab.github.io/publications/">Selected publications</a>
+        </p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="intro wrap" aria-labelledby="intro-h">
+        <h2 id="intro-h" class="visually-hidden" style="position: absolute; left: -9999px">Research program</h2>
+        <p>
+          We investigate the general principles that govern biological form, function, and diversity across scales — seeking to explain both the
+          regularities observed in nature and the mechanisms that generate biological variation.
+        </p>
+      </section>
+
+      <nav class="arch wrap" id="architecture" aria-labelledby="arch-title" aria-describedby="arch-caption">
+        <p class="kicker" style="color: var(--ochre-dark)">Research architecture</p>
+        <ol class="arch__tiers">
+          <li class="arch__tier">
+            <ul class="arch__nodes">
+              <li><a class="arch__node arch__node--goal" id="arch-title" href="#forecasting">A predictive science of the biosphere</a></li>
+            </ul>
+          </li>
+          <li class="arch__tier">
+            <p class="arch__label">Foundational theory</p>
+            <ul class="arch__nodes">
+              <li><a class="arch__node" href="#theory">Metabolic Scaling Theory</a></li>
+              <li><a class="arch__node" href="#theory">Trait Driver Theory</a></li>
+            </ul>
+          </li>
+          <li class="arch__tier">
+            <p class="arch__label">Fundamental research</p>
+            <ul class="arch__nodes">
+              <li><a class="arch__node" href="#plant-function">Plant form &amp; function</a></li>
+              <li><a class="arch__node" href="#macroecology">General laws of biodiversity</a></li>
+            </ul>
+          </li>
+          <li class="arch__tier">
+            <p class="arch__label">Integrated through</p>
+            <ul class="arch__nodes">
+              <li><a class="arch__node" href="#long-term">Long-term ecology &amp; experiments</a></li>
+              <li><a class="arch__node" href="#informatics">BIEN &amp; biodiversity informatics</a></li>
+              <li><span class="arch__chip">Remote sensing</span></li>
+              <li><span class="arch__chip">Modeling</span></li>
+            </ul>
+          </li>
+          <li class="arch__tier">
+            <ul class="arch__nodes">
+              <li><a class="arch__node" href="#forecasting">Biodiversity &amp; biosphere forecasting</a></li>
+            </ul>
+          </li>
+        </ol>
+        <p class="arch__caption" id="arch-caption">
+          Theories organize the questions. Observations, experiments, and data infrastructure enable tests and refinement. Forecasting integrates
+          these contributions. Select any theme to jump to it.
+        </p>
+      </nav>
+
+      <section class="scales" aria-labelledby="scales-h">
+        <div class="wrap">
+          <p class="kicker">Explore biology across scales</p>
+          <h2 id="scales-h">One set of principles, twenty-seven orders of magnitude</h2>
+          <p class="scales__sub">Move the slider to explore levels of biological organization — and the research that connects them.</p>
+
+          <div class="scales__dots" aria-hidden="true">
+            <span class="scales__dot" style="width: 10px; height: 10px"></span>
+            <span class="scales__dot" style="width: 16px; height: 16px"></span>
+            <span class="scales__dot" style="width: 24px; height: 24px"></span>
+            <span class="scales__dot" data-on style="width: 34px; height: 34px"></span>
+            <span class="scales__dot" style="width: 46px; height: 46px"></span>
+            <span class="scales__dot" style="width: 58px; height: 58px"></span>
+            <span class="scales__dot" style="width: 72px; height: 72px"></span>
+          </div>
+
+          <label for="scale-slider" style="position: absolute; left: -9999px">Level of biological organization</label>
+          <input class="scales__slider" type="range" id="scale-slider" min="0" max="6" step="1" value="3" aria-describedby="scale-desc" />
+          <ul class="scales__ticks" aria-hidden="true">
+            <li>Molecules</li>
+            <li>Cells</li>
+            <li>Leaves</li>
+            <li>Organisms</li>
+            <li>Communities</li>
+            <li>Ecosystems</li>
+            <li>Biosphere</li>
+          </ul>
+
+          <div class="scales__panel" id="scale-desc" aria-live="polite">
+            <h3 id="scale-title">Organisms</h3>
+            <p id="scale-text">The scaling of biological form, function, and life histories with body size.</p>
+            <p class="scales__conn">Research connection</p>
+            <p><a id="scale-link" href="#theory">Metabolic Scaling Theory</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="disc wrap" aria-labelledby="disc-h">
+        <h2 id="disc-h">Featured discoveries</h2>
+        <p class="disc__sub">Verified findings, updated as new research is published.</p>
+        <ul class="disc__grid">
+          <li class="disc__card">
+            <img src="/assets/img/field/pftc5_peru.jpeg" alt="Researchers measuring plant traits on a high-Andean slope" />
+            <div class="disc__body">
+              <span class="disc__tag">The commonness of rarity</span>
+              <span class="disc__num">36.5%</span>
+              <p>of the estimated global flora is exceedingly rare — recorded five or fewer times.</p>
+              <p class="disc__cite"><a href="https://doi.org/10.1126/sciadv.aaz0414">Enquist et al. 2019 · Science Advances</a></p>
+            </div>
+          </li>
+          <li class="disc__card">
+            <img src="/assets/img/field/sefdp_lidar.jpg" alt="LiDAR scan revealing the three-dimensional structure of a tropical forest canopy" />
+            <div class="disc__body">
+              <span class="disc__tag">Mapping the world's flora</span>
+              <span class="disc__num">284&nbsp;million</span>
+              <p>botanical observation records integrated into the global BIEN 4.2 database.</p>
+              <p class="disc__cite"><a href="https://doi.org/10.1111/2041-210X.70274">Enquist et al. 2026 · Methods in Ecology and Evolution</a></p>
+            </div>
+          </li>
+          <li class="disc__card">
+            <img src="/assets/img/field/aberg_andes.jpeg" alt="Arid Andean landscape under strong sun" />
+            <div class="disc__body">
+              <span class="disc__tag">Forecasting biodiversity</span>
+              <span class="disc__num">993 species</span>
+              <p>of cacti assessed: severe drought raises the share losing suitable climate from 58–61% to 69–72%.</p>
+              <p class="disc__cite"><a href="https://doi.org/10.1038/s41586-026-11265-1">Pillet et al. 2026 · Nature</a></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <div class="themes wrap">
+        <section class="theme" id="theory" aria-labelledby="t1-h">
+          <div>
+            <p class="theme__num">01 / General theory</p>
+            <h2 id="t1-h">Why does life scale with size?</h2>
+            <p>
+              Metabolic Scaling Theory links biological rates, times, and structures to the physical constraints governing organismal function. Trait
+              Driver Theory extends this to communities: ecosystem processes depend not only on mean trait values but on the full distribution of
+              traits.
+            </p>
+            <p class="theme__pubs">Selected publications — Enquist &amp; Kempes 2026 · West et al. 1997 · Enquist et al. 2015</p>
+          </div>
+          <figure class="theme__media">
+            <img
+              src="/assets/img/wordpress/yoda_self_thinning_fig1.png"
+              alt="Log-log plot showing plant density declining as a power function of mean plant mass"
+            />
+            <figcaption>Self-thinning in plant stands — a scaling prediction tested against data.</figcaption>
+          </figure>
+        </section>
+
+        <section class="theme" id="macroecology" aria-labelledby="t2-h">
+          <div>
+            <p class="theme__num">02 / Macroecology</p>
+            <h2 id="t2-h">Why are some species common and most species rare?</h2>
+            <p>
+              We seek general laws governing the distribution, abundance, diversity, and functioning of life — from the prevalence of rarity across
+              the global flora to the climatic niches that predict range size and dominance.
+            </p>
+            <p class="theme__pubs">Selected publications — Enquist et al. 2019 · Enquist et al. 2020 · Moulatlet et al. 2025</p>
+          </div>
+          <figure class="theme__media">
+            <img src="/assets/img/wordpress/sparc_overview_map.jpg" alt="Map of the Americas showing modeled plant biodiversity priority regions" />
+            <figcaption>Continental-scale patterns built from hundreds of millions of records.</figcaption>
+          </figure>
+        </section>
+
+        <section class="theme" id="plant-function" aria-labelledby="t3-h">
+          <div>
+            <p class="theme__num">03 / Plant function</p>
+            <h2 id="t3-h">What constraints shape the diversity of plant form?</h2>
+            <p>
+              We integrate biophysics, hydraulics, energetics, and trait-based ecology to understand variation in plant anatomy, physiology, and
+              performance — from leaf venation networks to whole-tree water transport.
+            </p>
+            <p class="theme__pubs">Selected publications — Matos et al. 2025 · Michaletz et al. 2016 · Savage et al. 2010</p>
+          </div>
+          <figure class="theme__media">
+            <img
+              src="/assets/img/ecophysiology/matos2025_fig2.png"
+              alt="Grid of cleared leaves showing venation networks color-coded by vein order"
+            />
+            <figcaption>Four hundred million years of leaf venation evolution.</figcaption>
+          </figure>
+        </section>
+
+        <section class="theme" id="long-term" aria-labelledby="t4-h">
+          <div>
+            <p class="theme__num">04 / Long-term ecology</p>
+            <h2 id="t4-h">What does half a century of forest data reveal?</h2>
+            <p>
+              Long-term observations and experiments ground our theory in reality: a tropical dry forest censused since 1976, a Rocky Mountain
+              elevational transect, and whole-community transplant experiments across the Northern Hemisphere.
+            </p>
+            <p class="theme__pubs">Selected publications — Swenson et al. 2020 · Bektaş et al. 2026 · Sloat et al. 2015</p>
+          </div>
+          <figure class="theme__media">
+            <img src="/assets/img/field/sefdp_resurvey_team.jpeg" alt="Field team measuring trees in a seasonally dry tropical forest" />
+            <figcaption>Resurvey team at the San Emilio Forest Dynamics Plot, Costa Rica.</figcaption>
+          </figure>
+        </section>
+
+        <section class="theme" id="informatics" aria-labelledby="t5-h">
+          <div>
+            <p class="theme__num">05 / Biodiversity informatics</p>
+            <h2 id="t5-h">Can we integrate the world's botanical knowledge?</h2>
+            <p>
+              Predictive biodiversity science requires integrated, standardized, accessible data. We help lead BIEN — a global database and an
+              ecosystem of open-source tools — and contribute to the Open Traits Network.
+            </p>
+            <p class="theme__pubs">Selected publications — Enquist et al. 2026 · Gallagher et al. 2020 · Maitner et al. 2018</p>
+          </div>
+          <figure class="theme__media">
+            <img src="/assets/img/wordpress/bci-trail-map.jpg" alt="Gridded trail map of the Barro Colorado Island forest plot" />
+            <figcaption>From individual plots to a global data commons.</figcaption>
+          </figure>
+        </section>
+
+        <section class="theme" id="forecasting" aria-labelledby="t6-h">
+          <div>
+            <p class="theme__num">06 / Forecasting</p>
+            <h2 id="t6-h">How will the biosphere change in the Anthropocene?</h2>
+            <p>
+              We integrate theory, traits, biodiversity data, and climate information to forecast species distributions, extinction risk, and
+              ecosystem functioning — with climatic extremes and uncertainty made explicit.
+            </p>
+            <p class="theme__pubs">Selected publications — Pillet et al. 2026 · Boonman et al. 2024, 2025 · Hannah et al. 2020</p>
+          </div>
+          <figure class="theme__media">
+            <img src="/assets/img/field/rmbl_alpine.jpg" alt="Alpine meadow in full summer bloom beneath mountain ridges" />
+            <figcaption>Forecasts grounded in field-measured mechanisms.</figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <section class="bien" aria-labelledby="bien-h">
+        <div class="wrap">
+          <p class="kicker">Biodiversity informatics</p>
+          <h2 id="bien-h">Exploring the diversity of life on Earth</h2>
+          <p class="bien__lede">
+            BIEN 4.2 — a global integration of plant observations, traits, plots, and ranges, with open tools for reproducible science.
+          </p>
+          <ul class="bien__stats">
+            <li><span class="bien__num">284.5M</span><span class="bien__label">occurrence records</span></li>
+            <li><span class="bien__num">25.9M</span><span class="bien__label">trait measurements</span></li>
+            <li><span class="bien__num">363,258</span><span class="bien__label">vegetation plots</span></li>
+            <li><span class="bien__num">289,743</span><span class="bien__label">global range maps</span></li>
+          </ul>
+          <p class="bien__src">
+            Source: <a href="https://doi.org/10.1111/2041-210X.70274">Enquist et al. (2026)</a>, Table 3 ·
+            <a href="https://biendata.org/">biendata.org</a>
+          </p>
+          <div class="bien__launch">
+            <button class="btn btn--solid" type="button" id="launch-explorer">Launch the BIEN Species Explorer</button>
+            <p style="font-size: 0.85rem; margin-top: 0.6rem">The interactive application loads only on request, keeping this page fast.</p>
+          </div>
+          <div class="bien__frame-wrap" id="explorer-slot" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot wrap">
+      <p>
+        Design mockup only — not the production page. Palette: Forest #183D32 · Sage #477B70 · Ochre #B38B50 · Limestone #F5F3ED · Charcoal #20292D.
+        Type: Source Serif 4 / Source Sans 3.
+      </p>
+      <p><a href="https://enquistlab.github.io/research/">Return to the current research page</a></p>
+    </footer>
+
+    <script>
+      (function () {
+        var levels = [
+          {
+            name: "Molecules",
+            text: "Metabolic reaction networks and the temperature dependence of biochemical kinetics.",
+            link: "#theory",
+            label: "Metabolic Scaling Theory",
+          },
+          {
+            name: "Cells",
+            text: "Cellular metabolism and the origins of quarter-power scaling in living systems.",
+            link: "#theory",
+            label: "Metabolic Scaling Theory",
+          },
+          {
+            name: "Leaves",
+            text: "Venation networks, energy balance, and the biophysics of leaf form and function.",
+            link: "#plant-function",
+            label: "Plant function",
+          },
+          {
+            name: "Organisms",
+            text: "The scaling of biological form, function, and life histories with body size.",
+            link: "#theory",
+            label: "Metabolic Scaling Theory",
+          },
+          {
+            name: "Communities",
+            text: "Trait distributions, assembly, and dynamics of species living together.",
+            link: "#theory",
+            label: "Trait Driver Theory",
+          },
+          {
+            name: "Ecosystems",
+            text: "Carbon, water, and nutrient fluxes emerging from the organisms within.",
+            link: "#long-term",
+            label: "Long-term ecology",
+          },
+          {
+            name: "Biosphere",
+            text: "Global biodiversity, its organization, and its future under global change.",
+            link: "#forecasting",
+            label: "Biodiversity forecasting",
+          },
+        ];
+        var slider = document.getElementById("scale-slider");
+        var title = document.getElementById("scale-title");
+        var text = document.getElementById("scale-text");
+        var link = document.getElementById("scale-link");
+        var dots = document.querySelectorAll(".scales__dot");
+        function update() {
+          var i = parseInt(slider.value, 10);
+          var L = levels[i];
+          title.textContent = L.name;
+          text.textContent = L.text;
+          link.textContent = L.label;
+          link.setAttribute("href", L.link);
+          slider.setAttribute("aria-valuetext", L.name);
+          dots.forEach(function (d, j) {
+            if (j === i) {
+              d.setAttribute("data-on", "");
+            } else {
+              d.removeAttribute("data-on");
+            }
+          });
+        }
+        slider.addEventListener("input", update);
+        update();
+
+        var btn = document.getElementById("launch-explorer");
+        var slot = document.getElementById("explorer-slot");
+        btn.addEventListener("click", function () {
+          var f = document.createElement("iframe");
+          f.src = "https://benquist.shinyapps.io/bien-species-shinyapp/";
+          f.title = "BIEN Species Explorer — interactive occurrence and range map application";
+          slot.appendChild(f);
+          btn.disabled = true;
+          btn.textContent = "Species Explorer loaded below";
+          f.addEventListener("load", function () {
+            f.focus();
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,6 +1,6 @@
-# Web Accessibility Audit
+# Markdown Accessibility Audit
 
-An audit of web content, run on 2026-12-04. Read the executive summary for the verdict, the priorities section for what to do first, and the findings tables for detail.
+An audit of markdown documentation, run on 2026-12-07. Read the executive summary for the verdict, the priorities section for what to do first, and the findings tables for detail.
 
 ## Metadata
 
@@ -8,30 +8,30 @@ What was audited, with what, and under which settings.
 
 | Field | Value |
 |---|---|
-| Date | 2026-12-04 |
+| Date | 2026-12-07 |
 | Scope | 1 item |
-| Skills run | alt-text-headings, keyboard-navigator |
+| Skills run | accessibility-lead |
 | Tooling | node v25.9.0, a11y-mcp-server 7.1.0 |
 | Scan configuration | defaults, no config file found |
-| Checks counted | 17 |
+| Checks counted | 10 |
 
 Audited:
 
-- `/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/news.md`
+- `design-mockup-research.html (new standalone mockup page)`
 
 ## Executive summary
 
-Pass. No critical or serious findings.
+Fail. Critical or serious findings must be fixed before this ships.
 
 The headline numbers for this run.
 
 | Measure | Value |
 |---|---|
-| Score | 92 out of 100 |
+| Score | 90 out of 100 |
 | Grade | A |
-| Findings | 4 |
-| Blocking (critical plus serious) | 0 |
-| Verdict | Pass |
+| Findings | 1 |
+| Blocking (critical plus serious) | 1 |
+| Verdict | Fail |
 
 ## Severity breakdown
 
@@ -40,41 +40,27 @@ Counts by severity, highest impact first.
 | Severity | Count | What it means |
 |---|---:|---|
 | critical | 0 | Blocks a person from completing the task |
-| serious | 0 | Major barrier with a difficult workaround |
-| moderate | 3 | Real friction, workaround exists |
-| minor | 1 | Noticeable but rarely blocking |
+| serious | 1 | Major barrier with a difficult workaround |
+| moderate | 0 | Real friction, workaround exists |
+| minor | 0 | Noticeable but rarely blocking |
 
 ## Findings
 
-4 findings, ordered by severity then by rule.
+1 findings, ordered by severity then by rule.
 
-### Moderate (3)
-
-Each row names the rule, the criterion it fails, where it is, and what to change.
-
-| Rule | WCAG | Location | Problem | Fix |
-|---|---|---|---|---|
-| `ALT-001-functional-image-redundant` | 1.1.1 A | _pages/news.md:34 | Image inside a text link carried verbose alt duplicating the link title plus an editorial claim. | RESOLVED in this session: Made image decorative within the link: alt="" (anchor already contains date, source, and full title). |
-| `ALT-002-image-text-mismatch` | 1.1.1 A | _pages/news.md:50 | Feature image alt described silhouetted saguaros at orange sunset; served image shows sunlit golden-hour saguaros, trail, mountains, blue sky. | RESOLVED in this session: Replaced with alt matching the served image: 'A hiking trail winds through a forest of giant saguaro cacti lit by the sunset, with mountains and a clear blue sky behind'. |
-| `ALT-002-image-text-mismatch` | 1.1.1 A | _pages/news.md:58 | WIRED card alt described sun-scorched cacti under intense light; served image shows dark silhouetted saguaros against clouded dusk sky. | RESOLVED in this session: Replaced with 'Saguaro cacti silhouetted against dark storm clouds at dusk'. |
-
-### Minor (1)
+### Serious (1)
 
 Each row names the rule, the criterion it fails, where it is, and what to change.
 
 | Rule | WCAG | Location | Problem | Fix |
 |---|---|---|---|---|
-| `ALT-003-terse-inconsistent-alt` | 1.1.1 A | _pages/news.md:61 | Demoted ScienceDaily card used terse alt 'Forest from above' while the identical image elsewhere uses 'Forest canopy viewed from above'. | RESOLVED in this session: Unified to 'Forest canopy viewed from above'. |
+| `color-contrast` | 1.4.3 AA | design-mockup-research.html (.kicker on limestone/forest, .theme__num, .scales__conn) | Four accent-text styles (ochre #B38B50 / sage #477B70 at small sizes) fell below 4.5:1 on their backgrounds. | FIXED: introduced --ochre-dark #8A6633 for light backgrounds and --ochre-light #D4A96A for forest/charcoal backgrounds; axe re-scan returns zero violations. |
 
 ## Remediation priorities
 
-Fix these components first. Each one carries the same defect in several places, so one fix clears every instance.
+Then the 1 remaining blocking findings, in this order:
 
-| Component | Instances | Worst severity | Rules |
-|---|---:|---|---|
-| news-card | 2 | moderate | `ALT-002-image-text-mismatch`, `ALT-003-terse-inconsistent-alt` |
-
-The remaining 4 moderate and minor findings can follow in normal work.
+1. `color-contrast` at design-mockup-research.html (.kicker on limestone/forest, .theme__num, .scales__conn). FIXED: introduced --ochre-dark #8A6633 for light backgrounds and --ochre-light #D4A96A for forest/charcoal backgrounds; axe re-scan returns zero violations.
 
 ## Delta tracking
 
@@ -82,45 +68,38 @@ Movement since the previous report.
 
 | Change | Count |
 |---|---:|
-| Fixed | 0 |
-| New | 4 |
+| Fixed | 4 |
+| New | 1 |
 | Persistent | 0 |
 | Regressed | 0 |
 
-Score moved from 100 to 92.
+Score moved from 92 to 90.
 
 ## What passed
 
-13 checks ran and found nothing.
+8 checks ran and found nothing.
 
-- 2.1.1 Keyboard (A): every new element is a native <a href>, reachable by Tab and activated by Enter
-- 2.1.4 Character Key Shortcuts (A): no key handlers added
-- 2.4.3 Focus Order (A): tab order follows DOM order, which matches visual order in strip, feature, and card grid
-- All images in the changed region have alt attributes
-- Heading hierarchy correct: layout h1, section h2, h3.news-title per feature/card; no skipped levels
-- IUCN card alt visually verified (bat at cactus flower at night); unverifiable 'white' flower descriptor removed
-- No empty headings; headings contain links
-- No focus-indicator suppression in the diff (2.4.7 unaffected)
-- No icon fonts, SVGs, or CSS background images conveying information in the changed content
-- No keyboard trap: static anchors only; no focus-capturing script or widget added
-- No tabindex introduced; no positive-tabindex reordering
-- Only inline handler is onerror on <img> (error-recovery, not user interaction)
-- Scrollable strip remains keyboard-operable: every child is a focusable anchor
+- Accessibility tree: slider exposed with accessible name + aria-valuetext; keyboard ArrowRight updates live panel and research link
+- All images carry descriptive alt; figures use figcaption
+- Click-to-load iframe facade: real button, iframe titled, button disabled with state change text after load
+- Diagram: real links for sections, unlinked chips for non-sections; reading order = DOM order
+- Heading outline: single h1, sequential h2s, h3 only within scales section
+- Landmarks: banner / main / labelled nav / contentinfo; skip link focusable
+- axe-core full WCAG 2.2 A/AA scan: 0 violations after fix
+- prefers-reduced-motion disables smooth scroll and transitions
 
 ## Needs a human
 
 Items a skill could not decide, or could not check automatically.
 
-- **alt-text-headings**: All new links use target=_blank rel=noopener with no new-window indication in accessible name — pre-existing site-wide pattern, not introduced by this change (3.2.5 is AAA).
-- **alt-text-headings**: Hotlinked images use onerror fallbacks; adjacent link text preserves meaning on image failure.
-- **keyboard-navigator**: Static review from DOM order and stylesheet; no CSS order/row-reverse/float reordering found for the affected containers.
-- **keyboard-navigator**: target=_blank without warning is a pre-existing site-wide pattern (AAA concern only).
+- **accessibility-lead**: Specialist subagent dispatch unavailable this session (quota, HTTP 402); lead ran axe-core via browser injection plus manual accessibility-tree and keyboard verification instead. Playwright-based MCP scanners not installed in repo.
+- **accessibility-lead**: Asset 403s under file:// are expected; /assets/img paths resolve when deployed.
 
 ## Next steps
 
-1. Keep the current checks in continuous integration so this does not regress.
-2. Re-audit when the interface changes materially, or quarterly.
-3. Confirm the automated result with a manual screen reader and keyboard pass.
+1. Fix the 1 blocking findings above, starting with any repeated component.
+2. Re-run this audit and check the delta section for regressions.
+3. Wire the scan into continuous integration so the next regression is caught before review.
 
 Automated checks find a minority of accessibility barriers. A passing score is a floor, not a guarantee.
 
@@ -131,117 +110,57 @@ The merged findings, embedded so the next run can compute a delta without parsin
 ```json a11y-findings
 {
   "skills": [
-    "alt-text-headings",
-    "keyboard-navigator"
+    "accessibility-lead"
   ],
   "scope": [
-    "/Users/brianjenquist/VSCode/enquistlab-site-migration/_pages/news.md"
+    "design-mockup-research.html (new standalone mockup page)"
   ],
   "findings": [
     {
-      "rule": "ALT-001-functional-image-redundant",
-      "wcag": "1.1.1 A",
-      "severity": "moderate",
-      "location": "_pages/news.md:34",
-      "summary": "Image inside a text link carried verbose alt duplicating the link title plus an editorial claim.",
-      "fix": "RESOLVED in this session: Made image decorative within the link: alt=\"\" (anchor already contains date, source, and full title).",
-      "component": "news-latest__item",
+      "rule": "color-contrast",
+      "wcag": "1.4.3 AA",
+      "severity": "serious",
+      "location": "design-mockup-research.html (.kicker on limestone/forest, .theme__num, .scales__conn)",
+      "summary": "Four accent-text styles (ochre #B38B50 / sage #477B70 at small sizes) fell below 4.5:1 on their backgrounds.",
+      "fix": "FIXED: introduced --ochre-dark #8A6633 for light backgrounds and --ochre-light #D4A96A for forest/charcoal backgrounds; axe re-scan returns zero violations.",
+      "evidence": "axe-core 4.10.2, wcag2a/wcag2aa/wcag21a/wcag21aa/wcag22aa tags, before: 1 violation class / 4 nodes; after: 0 violations",
       "foundBy": [
-        "alt-text-headings"
-      ]
-    },
-    {
-      "rule": "ALT-002-image-text-mismatch",
-      "wcag": "1.1.1 A",
-      "severity": "moderate",
-      "location": "_pages/news.md:50",
-      "summary": "Feature image alt described silhouetted saguaros at orange sunset; served image shows sunlit golden-hour saguaros, trail, mountains, blue sky.",
-      "fix": "RESOLVED in this session: Replaced with alt matching the served image: 'A hiking trail winds through a forest of giant saguaro cacti lit by the sunset, with mountains and a clear blue sky behind'.",
-      "component": "news-feature",
-      "foundBy": [
-        "alt-text-headings"
-      ]
-    },
-    {
-      "rule": "ALT-002-image-text-mismatch",
-      "wcag": "1.1.1 A",
-      "severity": "moderate",
-      "location": "_pages/news.md:58",
-      "summary": "WIRED card alt described sun-scorched cacti under intense light; served image shows dark silhouetted saguaros against clouded dusk sky.",
-      "fix": "RESOLVED in this session: Replaced with 'Saguaro cacti silhouetted against dark storm clouds at dusk'.",
-      "component": "news-card",
-      "foundBy": [
-        "alt-text-headings"
-      ]
-    },
-    {
-      "rule": "ALT-003-terse-inconsistent-alt",
-      "wcag": "1.1.1 A",
-      "severity": "minor",
-      "location": "_pages/news.md:61",
-      "summary": "Demoted ScienceDaily card used terse alt 'Forest from above' while the identical image elsewhere uses 'Forest canopy viewed from above'.",
-      "fix": "RESOLVED in this session: Unified to 'Forest canopy viewed from above'.",
-      "component": "news-card",
-      "foundBy": [
-        "alt-text-headings"
+        "accessibility-lead"
       ]
     }
   ],
   "passed": [
-    "2.1.1 Keyboard (A): every new element is a native <a href>, reachable by Tab and activated by Enter",
-    "2.1.4 Character Key Shortcuts (A): no key handlers added",
-    "2.4.3 Focus Order (A): tab order follows DOM order, which matches visual order in strip, feature, and card grid",
-    "All images in the changed region have alt attributes",
-    "Heading hierarchy correct: layout h1, section h2, h3.news-title per feature/card; no skipped levels",
-    "IUCN card alt visually verified (bat at cactus flower at night); unverifiable 'white' flower descriptor removed",
-    "No empty headings; headings contain links",
-    "No focus-indicator suppression in the diff (2.4.7 unaffected)",
-    "No icon fonts, SVGs, or CSS background images conveying information in the changed content",
-    "No keyboard trap: static anchors only; no focus-capturing script or widget added",
-    "No tabindex introduced; no positive-tabindex reordering",
-    "Only inline handler is onerror on <img> (error-recovery, not user interaction)",
-    "Scrollable strip remains keyboard-operable: every child is a focusable anchor"
+    "Accessibility tree: slider exposed with accessible name + aria-valuetext; keyboard ArrowRight updates live panel and research link",
+    "All images carry descriptive alt; figures use figcaption",
+    "Click-to-load iframe facade: real button, iframe titled, button disabled with state change text after load",
+    "Diagram: real links for sections, unlinked chips for non-sections; reading order = DOM order",
+    "Heading outline: single h1, sequential h2s, h3 only within scales section",
+    "Landmarks: banner / main / labelled nav / contentinfo; skip link focusable",
+    "axe-core full WCAG 2.2 A/AA scan: 0 violations after fix",
+    "prefers-reduced-motion disables smooth scroll and transitions"
   ],
   "notes": [
     {
-      "skill": "alt-text-headings",
-      "note": "All new links use target=_blank rel=noopener with no new-window indication in accessible name — pre-existing site-wide pattern, not introduced by this change (3.2.5 is AAA)."
+      "skill": "accessibility-lead",
+      "note": "Specialist subagent dispatch unavailable this session (quota, HTTP 402); lead ran axe-core via browser injection plus manual accessibility-tree and keyboard verification instead. Playwright-based MCP scanners not installed in repo."
     },
     {
-      "skill": "alt-text-headings",
-      "note": "Hotlinked images use onerror fallbacks; adjacent link text preserves meaning on image failure."
-    },
-    {
-      "skill": "keyboard-navigator",
-      "note": "Static review from DOM order and stylesheet; no CSS order/row-reverse/float reordering found for the affected containers."
-    },
-    {
-      "skill": "keyboard-navigator",
-      "note": "target=_blank without warning is a pre-existing site-wide pattern (AAA concern only)."
+      "skill": "accessibility-lead",
+      "note": "Asset 403s under file:// are expected; /assets/img paths resolve when deployed."
     }
   ],
   "counts": {
     "critical": 0,
-    "serious": 0,
-    "moderate": 3,
-    "minor": 1
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
   },
-  "components": [
-    {
-      "component": "news-card",
-      "count": 2,
-      "worst": "moderate",
-      "rules": [
-        "ALT-002-image-text-mismatch",
-        "ALT-003-terse-inconsistent-alt"
-      ]
-    }
-  ],
-  "score": 92,
+  "components": [],
+  "score": 90,
   "grade": "A",
-  "penalty": 7,
-  "checks": 17,
-  "generated": "2026-12-04",
-  "template": "web"
+  "penalty": 5,
+  "checks": 10,
+  "generated": "2026-12-07",
+  "template": "markdown"
 }
 ```

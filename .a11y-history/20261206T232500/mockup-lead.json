@@ -1,0 +1,23 @@
+{
+  "skill": "accessibility-lead",
+  "scope": ["design-mockup-research.html (new standalone mockup page)"],
+  "findings": [
+    {"rule": "color-contrast", "wcag": "1.4.3 AA", "severity": "serious",
+     "location": "design-mockup-research.html (.kicker on limestone/forest, .theme__num, .scales__conn)",
+     "summary": "Four accent-text styles (ochre #B38B50 / sage #477B70 at small sizes) fell below 4.5:1 on their backgrounds.",
+     "fix": "FIXED: introduced --ochre-dark #8A6633 for light backgrounds and --ochre-light #D4A96A for forest/charcoal backgrounds; axe re-scan returns zero violations.",
+     "evidence": "axe-core 4.10.2, wcag2a/wcag2aa/wcag21a/wcag21aa/wcag22aa tags, before: 1 violation class / 4 nodes; after: 0 violations"}
+  ],
+  "passed": [
+    "axe-core full WCAG 2.2 A/AA scan: 0 violations after fix",
+    "Heading outline: single h1, sequential h2s, h3 only within scales section",
+    "Landmarks: banner / main / labelled nav / contentinfo; skip link focusable",
+    "Accessibility tree: slider exposed with accessible name + aria-valuetext; keyboard ArrowRight updates live panel and research link",
+    "Click-to-load iframe facade: real button, iframe titled, button disabled with state change text after load",
+    "All images carry descriptive alt; figures use figcaption",
+    "Diagram: real links for sections, unlinked chips for non-sections; reading order = DOM order",
+    "prefers-reduced-motion disables smooth scroll and transitions"
+  ],
+  "notes": ["Specialist subagent dispatch unavailable this session (quota, HTTP 402); lead ran axe-core via browser injection plus manual accessibility-tree and keyboard verification instead. Playwright-based MCP scanners not installed in repo.",
+            "Asset 403s under file:// are expected; /assets/img paths resolve when deployed."]
+}
