@@ -142,8 +142,8 @@ Trait Driver Theory (TDT) integrates metabolic scaling and trait-based ecology t
 <p class="theme-editorial__pubs">Selected publications — <a href="https://doi.org/10.1146/annurev-ecolsys-102924-040423">Enquist &amp; Kempes 2026</a> · <a href="https://doi.org/10.1126/science.276.5309.122">West, Brown &amp; Enquist 1997</a> · <a href="https://doi.org/10.1016/bs.aecr.2015.02.001">Enquist et al. 2015</a> · <a href="https://doi.org/10.1890/03-9000">Brown et al. 2004</a> · <a href="https://doi.org/10.1073/pnas.0812294106">West, Enquist &amp; Brown 2009</a></p>
 </div>
 <figure class="theme-editorial__media">
-<img src="{{ '/assets/img/ecophysiology/brummer2021_fig1_full.png' | relative_url }}" alt="Side-by-side comparison of a tree's branching architecture and a mammalian lung vascular network, with scatter plots of branching geometry" width="1870" height="2420" loading="lazy">
-<figcaption>Plant and animal vascular networks share branching principles — a geometric foundation of metabolic scaling. © Brummer et al. 2021, <em>J. R. Soc. Interface</em>, CC-BY 4.0.</figcaption>
+<img src="{{ '/assets/img/ecophysiology/brummer2021_fig1_panels_ab.png' | relative_url }}" alt="A mouse lung and a tree crown shown side by side above a scatter plot of branch lengths versus diameters for mammal and plant networks, with diagrams of branching junctions" width="712" height="412" loading="lazy">
+<figcaption>A tree crown and a mammalian lung follow the same branching rules — the shared network geometry that generates quarter-power metabolic scaling. © Brummer et al. 2021, <em>J. R. Soc. Interface</em>, CC-BY 4.0 (cropped from Fig. 1).</figcaption>
 </figure>
 </section>
 
@@ -157,8 +157,8 @@ Our macroecological research seeks general principles governing the distribution
 <p class="theme-editorial__pubs">Selected publications — <a href="https://doi.org/10.1126/sciadv.aaz0414">Enquist et al. 2019</a> · <a href="https://doi.org/10.1038/s41467-020-14369-y">Enquist et al. 2020</a> · <a href="https://doi.org/10.1073/pnas.2517585122">Moulatlet et al. 2025</a> · <a href="https://royalsocietypublishing.org/doi/full/10.1098/rstb.2023.0010">Enquist et al. 2024</a></p>
 </div>
 <figure class="theme-editorial__media">
-<img src="{{ '/assets/img/wordpress/sparc_overview_map.jpg' | relative_url }}" alt="SPARC map of modeled plant-conservation priority regions across the Americas and Afrotropics under RCP 8.5" width="1474" height="706" loading="lazy">
-<figcaption>Continental-scale patterns built from hundreds of millions of records.</figcaption>
+<img src="{{ '/assets/img/wordpress/c-clahe060611-67_dubautia-latifolia.jpg' | relative_url }}" alt="Cleared and stained leaf of Dubautia latifolia showing its venation network in fine detail" width="2045" height="1558" loading="lazy">
+<figcaption><em>Dubautia latifolia</em>, a rare Hawaiian endemic. Rarity is the rule, not the exception: roughly a third of known plant species have been recorded five or fewer times (Enquist et al. 2019).</figcaption>
 </figure>
 </section>
 
@@ -187,7 +187,7 @@ Water moves from soil to canopy under tension, through networks whose geometry c
 </div>
 <figure class="theme-editorial__media">
 <img src="{{ '/assets/img/ecophysiology/matos2025_fig2.png' | relative_url }}" alt="Grid of cleared leaves showing venation networks color-coded by vein order" loading="lazy" width="1200" height="630">
-<figcaption>Hierarchical leaf venation — primary, secondary, and tertiary veins. © Matos et al. 2025, <em>Nature Plants</em>, CC-BY 4.0.</figcaption>
+<figcaption>Ways to plumb a leaf: vein hierarchies (primary, secondary, tertiary) reconstructed across 1,000 extant and fossil species — 400 million years of venation evolution. © Matos et al. 2025, <em>Nature Plants</em>, CC-BY 4.0.</figcaption>
 </figure>
 </section>
 
@@ -202,7 +202,7 @@ Long-term observations and experiments provide the foundation for testing theory
 </div>
 <figure class="theme-editorial__media theme-editorial__media--photo">
 <img src="{{ '/assets/img/field/sefdp_resurvey_team.jpeg' | relative_url }}" alt="Field team measuring trees in a seasonally dry tropical forest" loading="lazy" width="1536" height="2048">
-<figcaption>Resurvey team at the San Emilio Forest Dynamics Plot, Costa Rica.</figcaption>
+<figcaption>San Emilio, Costa Rica: every stem re-censused since 1976. Fifty years of mapped individuals are the raw material for detecting community-wide drought-driven shifts (Swenson et al. 2020).</figcaption>
 </figure>
 </section>
 
@@ -214,6 +214,11 @@ Long-term observations and experiments provide the foundation for testing theory
 <div markdown="1">
 Predictive biodiversity science requires integrated, standardized, and accessible data. We help lead the [Botanical Information and Ecology Network (BIEN)](https://biendata.org/) — a global database of plant observations, traits, plots, and ranges, plus an ecosystem of open-source tools ([TNRS](https://tnrs.biendata.org/), [GNRS](https://gnrs.biendata.org/), [GVS](https://gvs.biendata.org/), [NSR](https://nsr.biendata.org/)) that standardize, validate, and integrate biodiversity data. Rather than deleting questionable records, BIEN's services add quality-control flags, leaving filtering decisions to the researcher. We are also co-founders of the [Open Traits Network](https://opentraits.org/) ([Gallagher et al. 2020](https://doi.org/10.1038/s41559-020-1109-6)) and contributors to trait-data standards ([Keller et al. 2023](https://doi.org/10.1111/2041-210X.14033)). Explore the full tool catalog on [Tools &amp; Data]({{ '/resources/' | relative_url }}).
 </div>
+
+<figure class="theme-editorial__media" style="max-width:46rem;margin:1.4rem auto">
+<img src="{{ '/assets/img/wordpress/screen-shot-2020-12-29-at-6.27.29-pm.png' | relative_url }}" alt="BIEN data-standardization workflow in four steps: taxonomic name resolution (TNRS), geographic name resolution (GNRS), geocoordinate validation (GVS), and native species resolution (NSR)" width="1866" height="1084" loading="lazy">
+<figcaption>The BIEN quality pipeline: occurrence records flow through taxonomic (TNRS), geographic (GNRS), coordinate (GVS), and native-status (NSR) validation — flags, not deletions.</figcaption>
+</figure>
 
 <div class="bien-band jump-nav-skip">
 <p class="lb-kicker">BIEN 4.2</p>
@@ -267,9 +272,11 @@ Projections are conditional: we flag extrapolation beyond training climates (MES
 <p class="theme-editorial__pubs">Selected publications — <a href="https://doi.org/10.1038/s41586-026-11265-1">Pillet et al. 2026</a> · <a href="https://doi.org/10.1038/s41467-020-14369-y">Enquist et al. 2020</a> · <a href="https://doi.org/10.1038/s41559-021-01528-7">Jung et al. 2021</a> · <a href="https://doi.org/10.1038/s41467-023-44321-9">Boonman et al. 2024</a> · <a href="https://doi.org/10.1073/pnas.2420059122">Boonman et al. 2025</a> · <a href="https://doi.org/10.1111/ecog.05166">Hannah et al. 2020</a></p>
 
 </div>
-<figure class="theme-editorial__media theme-editorial__media--photo">
-<img src="{{ '/assets/img/field/rmbl_alpine.jpg' | relative_url }}" alt="Alpine meadow in full summer bloom beneath mountain ridges" loading="lazy" width="1356" height="2048">
-<figcaption>Forecasts grounded in field-measured mechanisms.</figcaption>
+<figure class="theme-editorial__media">
+<a href="{{ '/assets/img/wordpress/sparc_overview_map.jpg' | relative_url }}" target="_blank" rel="noopener" title="View full-size map">
+<img src="{{ '/assets/img/wordpress/sparc_overview_map.jpg' | relative_url }}" alt="SPARC map of modeled plant-conservation priority regions across the Americas, Africa, and tropical Asia under RCP 8.5" width="1474" height="706" loading="lazy">
+</a>
+<figcaption>Where protection buys the most future biodiversity: SPARC conservation priorities under RCP 8.5, modeled from hundreds of millions of BIEN occurrence records. Select the map to view it full size.</figcaption>
 </figure>
 </section>
 
