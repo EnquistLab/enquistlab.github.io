@@ -60,11 +60,24 @@ Each row names the rule, the criterion it fails, where it is, and what to change
 
 The remaining 1 moderate and minor findings can follow in normal work.
 
+## Delta tracking
+
+Movement since the previous report.
+
+| Change | Count |
+|---|---:|
+| Fixed | 0 |
+| New | 0 |
+| Persistent | 1 |
+| Regressed | 0 |
+
+Score moved from 96 to 96.
+
 ## What passed
 
 4 checks ran and found nothing.
 
-- All four image alternatives were reviewed against the supplied photographs.
+- Manual review: all seven image alternatives and captions describe the Greenland, drone, and Colorado photos.
 - No tables, diagrams, or emoji are present.
 - Rendered heading hierarchy is one template H1 followed by page H2 and H3 headings.
 - The contact link has descriptive text and a valid mailto target.
@@ -74,7 +87,7 @@ The remaining 1 moderate and minor findings can follow in normal work.
 Items a skill could not decide, or could not check automatically.
 
 - **markdown-scanner**: The Markdown scanner reports a missing H1 in the source file; this is a source-only warning, not a rendered-page defect, because the Jekyll page layout provides the single H1.
-- **markdown-scanner**: The user supplied these photos in the context of Greenland imagery. Alt text describes visible content; the first animal image is kept generic to avoid uncertain species identification.
+- **markdown-scanner**: The user supplied the Greenland and drone photos; the Colorado photos are existing Rocky Mountain Biological Laboratory assets. Alt text describes visible content without asserting uncertain species identification.
 
 ## Next steps
 
@@ -112,7 +125,7 @@ The merged findings, embedded so the next run can compute a delta without parsin
     }
   ],
   "passed": [
-    "All four image alternatives were reviewed against the supplied photographs.",
+    "Manual review: all seven image alternatives and captions describe the Greenland, drone, and Colorado photos.",
     "No tables, diagrams, or emoji are present.",
     "Rendered heading hierarchy is one template H1 followed by page H2 and H3 headings.",
     "The contact link has descriptive text and a valid mailto target."
@@ -124,7 +137,7 @@ The merged findings, embedded so the next run can compute a delta without parsin
     },
     {
       "skill": "markdown-scanner",
-      "note": "The user supplied these photos in the context of Greenland imagery. Alt text describes visible content; the first animal image is kept generic to avoid uncertain species identification."
+      "note": "The user supplied the Greenland and drone photos; the Colorado photos are existing Rocky Mountain Biological Laboratory assets. Alt text describes visible content without asserting uncertain species identification."
     }
   ],
   "counts": {

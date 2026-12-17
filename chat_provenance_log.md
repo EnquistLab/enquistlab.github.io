@@ -795,3 +795,8 @@ Changes: Added four WebP images to `assets/img/field/` showing antlered herbivor
 Accessibility review: The image descriptions were reviewed against the supplied visual attachments. The image reviewer found no wording defects and noted location/species cannot be independently verified from text alone; the Greenland context comes from the user's submission.
 
 Verification: The Markdown scanner reported one moderate source-only missing-H1 warning. The rendered page has a single H1 from `_layouts/page.liquid`, followed by H2/H3 body headings, so no source change was needed. The Jekyll build passed and generated the page plus all four Greenland images.
+
+## 2026-12-16 - Drone and Colorado photos added to Open Positions
+Prompt: Brian requested the drone photo and Colorado field imagery, especially a photo with a strong mountain view.
+Changes: Added the supplied drone-and-sensor photo and included the existing Rocky Mountain Biological Laboratory alpine plots and fieldwork photos, retaining the Greenland wildlife and fieldwork images. Added descriptive alt text and captions for all three additions.
+Verification: The Jekyll build passed; all seven photos appear in generated HTML, have alt text, and exist in the built site. Prettier and `git diff --check` passed.

@@ -45,4 +45,16 @@ We will share the official job announcement when it is available. In the meantim
     <img src="{{ '/assets/img/field/greenland_plant_sampling.webp' | relative_url }}" alt="A researcher examines tundra plants beside a lake, with a glacier in the distance" loading="lazy">
     <figcaption>Plant sampling in Greenland's tundra.</figcaption>
   </figure>
+  <figure>
+    <img src="{{ '/assets/img/field/drone_platform.webp' | relative_url }}" alt="A multirotor drone fitted with a sensor sits beside its equipment case" loading="lazy">
+    <figcaption>Drone and sensor platform for remote-sensing fieldwork.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/field/rmbl_alpine.jpg' | relative_url }}" alt="A researcher stands beside experimental alpine plots, with a forested mountain rising in the background" loading="lazy">
+    <figcaption>Alpine research plots at the Rocky Mountain Biological Laboratory, Colorado.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/field/rmbl_fieldwork.jpg' | relative_url }}" alt="Researchers take field measurements in alpine vegetation beneath a forested mountain slope" loading="lazy">
+    <figcaption>Field measurements at the Rocky Mountain Biological Laboratory, Colorado.</figcaption>
+  </figure>
 </div>
