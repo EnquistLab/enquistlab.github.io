@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Open Positions
+nav_title: open positions
 permalink: /open-positions/
 description: A postdoctoral opportunity in herbivory, plant traits, and climate feedbacks
 nav: true

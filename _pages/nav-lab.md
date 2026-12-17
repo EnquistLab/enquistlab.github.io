@@ -9,8 +9,6 @@ children:
     permalink: /about/
   - title: Field Sites
     permalink: /field-sites/
-  - title: News
-    permalink: /news/
   - title: Teaching
     permalink: /teaching/
   - title: Community

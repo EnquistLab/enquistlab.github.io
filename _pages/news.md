@@ -1,9 +1,10 @@
 ---
 layout: page
 title: news & press
+nav_title: news
 permalink: /news/
-nav: false
-nav_order: 3.15
+nav: true
+nav_order: 4.5
 _styles: |
   .section-jump-nav { display: none !important; }
   .news-shuffle-status {
