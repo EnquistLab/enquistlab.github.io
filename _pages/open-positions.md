@@ -30,11 +30,19 @@ We will share the official job announcement when it is available. In the meantim
 
 <div class="photo-pair">
   <figure>
-    <img src="{{ '/assets/img/field/rmbl_alpine.jpg' | relative_url }}" alt="Researcher beside instrumented alpine plots below mountain slopes at the Rocky Mountain Biological Laboratory in Colorado" loading="lazy">
-    <figcaption>Instrumented alpine research plots at the Rocky Mountain Biological Laboratory, Colorado.</figcaption>
+    <img src="{{ '/assets/img/field/greenland_herbivores.webp' | relative_url }}" alt="Two antlered herbivores move through sparse tundra vegetation" loading="lazy">
+    <figcaption>Large herbivores in Greenland's Arctic tundra.</figcaption>
   </figure>
   <figure>
-    <img src="{{ '/assets/img/field/rmbl_fieldwork.jpg' | relative_url }}" alt="Researchers taking environmental measurements among alpine vegetation at the Rocky Mountain Biological Laboratory in Colorado" loading="lazy">
-    <figcaption>Field measurements in an alpine meadow at the Rocky Mountain Biological Laboratory, Colorado.</figcaption>
+    <img src="{{ '/assets/img/field/greenland_musk_oxen.webp' | relative_url }}" alt="Two musk oxen stand among low Arctic tundra plants" loading="lazy">
+    <figcaption>Musk oxen in Greenland's tundra.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/field/greenland_field_team.webp' | relative_url }}" alt="Three researchers work around a field setup in an open, mountainous tundra landscape" loading="lazy">
+    <figcaption>Field research in Greenland's Arctic tundra.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/field/greenland_plant_sampling.webp' | relative_url }}" alt="A researcher examines tundra plants beside a lake, with a glacier in the distance" loading="lazy">
+    <figcaption>Plant sampling in Greenland's tundra.</figcaption>
   </figure>
 </div>

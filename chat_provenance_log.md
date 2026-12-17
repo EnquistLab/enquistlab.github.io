@@ -788,3 +788,10 @@ Review verdicts implemented: 01 Theory — Brummer full 7-panel figure (illegibl
 Prompt: Brian requested a new website tab for a postdoctoral opening, then supplied updated project text confirming the NSF and UK NERC proposal was selected for funding and naming the University of Cambridge, Marc Macias-Fauria, and Jeff Kerby.
 Changes: Added `_pages/open-positions.md` with the funded Herbivores as Climate Engineers postdoctoral opportunity, University of Arizona host location, summer 2027 start, January 2027 interviews, project areas and contact details, plus two existing Colorado field photographs with descriptive alt text. Added it to the generated top navigation using page metadata.
 Accessibility review: ARIA and keyboard reviewers found no issues in the proposed structure; the markdown scanner found no heading, alt-text, link, or other domain issues. Its default dash-style findings were avoided by using plain-language terms. The layout supplies the page H1; page headings begin at H2.
+
+## 2026-12-16 - Greenland photos added to Open Positions
+Prompt: Brian supplied six images after offering to drag and drop Greenland photos for the new postdoctoral page.
+Changes: Added four WebP images to `assets/img/field/` showing antlered herbivores, musk oxen, a field setup, and plant sampling. Updated `_pages/open-positions.md` to replace the Colorado photo pair with four Greenland wildlife and fieldwork photos, each with descriptive alt text and a concise caption. Two unused uploads were left unchanged.
+Accessibility review: The image descriptions were reviewed against the supplied visual attachments. The image reviewer found no wording defects and noted location/species cannot be independently verified from text alone; the Greenland context comes from the user's submission.
+
+Verification: The Markdown scanner reported one moderate source-only missing-H1 warning. The rendered page has a single H1 from `_layouts/page.liquid`, followed by H2/H3 body headings, so no source change was needed. The Jekyll build passed and generated the page plus all four Greenland images.

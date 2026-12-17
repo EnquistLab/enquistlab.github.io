@@ -1,0 +1,26 @@
+{
+  "skill": "markdown-scanner",
+  "scope": ["_pages/open-positions.md"],
+  "findings": [
+    {
+      "rule": "md-heading-h1",
+      "wcag": "n/a",
+      "severity": "moderate",
+      "confidence": "high",
+      "location": "open-positions.md:0",
+      "summary": "No H1 heading found. Documents should have exactly one top-level heading.",
+      "fix": "No source change is needed; the Jekyll page layout renders the single H1 from page.title, and the page body correctly starts at H2.",
+      "evidence": "_layouts/page.liquid outputs <h1 class=\"post-title\">{{ page.title }}</h1> before the page content."
+    }
+  ],
+  "passed": [
+    "Rendered heading hierarchy is one template H1 followed by page H2 and H3 headings.",
+    "All four image alternatives were reviewed against the supplied photographs.",
+    "The contact link has descriptive text and a valid mailto target.",
+    "No tables, diagrams, or emoji are present."
+  ],
+  "notes": [
+    "The Markdown scanner reports a missing H1 in the source file; this is a source-only warning, not a rendered-page defect, because the Jekyll page layout provides the single H1.",
+    "The user supplied these photos in the context of Greenland imagery. Alt text describes visible content; the first animal image is kept generic to avoid uncertain species identification."
+  ]
+}
