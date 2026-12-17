@@ -88,6 +88,7 @@ Items a skill could not decide, or could not check automatically.
 
 - **markdown-scanner**: The Markdown scanner reports a missing H1 in the source file; this is a source-only warning, not a rendered-page defect, because the Jekyll page layout provides the single H1.
 - **markdown-scanner**: The user supplied the Greenland and drone photos; the Colorado photos are existing Rocky Mountain Biological Laboratory assets. Alt text describes visible content without asserting uncertain species identification.
+- **markdown-scanner**: A specialist noted redundant generic wording in the first wildlife caption; the final alt text and caption were tightened, without guessing the species.
 
 ## Next steps
 
@@ -138,6 +139,10 @@ The merged findings, embedded so the next run can compute a delta without parsin
     {
       "skill": "markdown-scanner",
       "note": "The user supplied the Greenland and drone photos; the Colorado photos are existing Rocky Mountain Biological Laboratory assets. Alt text describes visible content without asserting uncertain species identification."
+    },
+    {
+      "skill": "markdown-scanner",
+      "note": "A specialist noted redundant generic wording in the first wildlife caption; the final alt text and caption were tightened, without guessing the species."
     }
   ],
   "counts": {

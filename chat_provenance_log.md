@@ -800,3 +800,4 @@ Verification: The Markdown scanner reported one moderate source-only missing-H1 
 Prompt: Brian requested the drone photo and Colorado field imagery, especially a photo with a strong mountain view.
 Changes: Added the supplied drone-and-sensor photo and included the existing Rocky Mountain Biological Laboratory alpine plots and fieldwork photos, retaining the Greenland wildlife and fieldwork images. Added descriptive alt text and captions for all three additions.
 Verification: The Jekyll build passed; all seven photos appear in generated HTML, have alt text, and exist in the built site. Prettier and `git diff --check` passed.
+Accessibility follow-up: A specialist reviewer recommended removing repeated generic wording between the first animal image's alt text and caption. The wording now describes the visible antlers and vegetation without guessing the species; the other six photo descriptions passed review.

@@ -30,8 +30,8 @@ We will share the official job announcement when it is available. In the meantim
 
 <div class="photo-pair">
   <figure>
-    <img src="{{ '/assets/img/field/greenland_herbivores.webp' | relative_url }}" alt="Two antlered herbivores move through sparse tundra vegetation" loading="lazy">
-    <figcaption>Large herbivores in Greenland's Arctic tundra.</figcaption>
+    <img src="{{ '/assets/img/field/greenland_herbivores.webp' | relative_url }}" alt="Two antlered animals walk through low tundra vegetation" loading="lazy">
+    <figcaption>Antlered wildlife in Greenland's Arctic tundra.</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/img/field/greenland_musk_oxen.webp' | relative_url }}" alt="Two musk oxen stand among low Arctic tundra plants" loading="lazy">
