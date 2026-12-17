@@ -75,11 +75,12 @@ Score moved from 96 to 96.
 
 ## What passed
 
-4 checks ran and found nothing.
+5 checks ran and found nothing.
 
 - Manual review: all seven image alternatives and captions describe the Greenland, drone, and Colorado photos.
 - No tables, diagrams, or emoji are present.
 - Rendered heading hierarchy is one template H1 followed by page H2 and H3 headings.
+- Specialist review confirmed the Colorado transect alt text lists the five labeled elevations and inset location map; its caption summarizes the Colorado elevation range.
 - The contact link has descriptive text and a valid mailto target.
 
 ## Needs a human
@@ -129,6 +130,7 @@ The merged findings, embedded so the next run can compute a delta without parsin
     "Manual review: all seven image alternatives and captions describe the Greenland, drone, and Colorado photos.",
     "No tables, diagrams, or emoji are present.",
     "Rendered heading hierarchy is one template H1 followed by page H2 and H3 headings.",
+    "Specialist review confirmed the Colorado transect alt text lists the five labeled elevations and inset location map; its caption summarizes the Colorado elevation range.",
     "The contact link has descriptive text and a valid mailto target."
   ],
   "notes": [

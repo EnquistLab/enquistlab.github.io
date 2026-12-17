@@ -802,3 +802,9 @@ Changes: Added the supplied drone-and-sensor photo and included the existing Roc
 Verification: The Jekyll build passed; all seven photos appear in generated HTML, have alt text, and exist in the built site. Prettier and `git diff --check` passed.
 Accessibility follow-up: A specialist reviewer recommended removing repeated generic wording between the first animal image's alt text and caption. The wording now describes the visible antlers and vegetation without guessing the species; the other six photo descriptions passed review.
 Deployment: Content commit `09e71945` is live. GitHub Pages deploy run `49951721940` and broken-link run `49952170336` succeeded; the live page and all seven photo URLs returned HTTP 200.
+
+## 2026-12-16 - Colorado elevation transect photo selected
+Prompt: Brian clarified that the Colorado photo with arrows marking field sites across elevation should be used.
+Changes: Replaced the second Colorado fieldwork image with the existing Rocky Mountain transect image annotated with five site elevations; retained the separate Colorado mountain-view photo. Added alt text and a caption naming the elevation range and every marked site elevation.
+Accessibility review: The specialist found no issues and confirmed that the alt text includes all five elevations and the inset map, while the caption succinctly summarizes the Colorado elevation range. The Markdown scan found only the source H1 warning satisfied by the page layout.
+Verification: The Jekyll build and Prettier check passed; the generated page contains the transect image with descriptive alt text and caption.

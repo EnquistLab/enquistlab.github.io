@@ -16,6 +16,7 @@
   "passed": [
     "Rendered heading hierarchy is one template H1 followed by page H2 and H3 headings.",
     "Manual review: all seven image alternatives and captions describe the Greenland, drone, and Colorado photos.",
+    "Specialist review confirmed the Colorado transect alt text lists the five labeled elevations and inset location map; its caption summarizes the Colorado elevation range.",
     "The contact link has descriptive text and a valid mailto target.",
     "No tables, diagrams, or emoji are present."
   ],

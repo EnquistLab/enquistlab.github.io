@@ -54,7 +54,7 @@ We will share the official job announcement when it is available. In the meantim
     <figcaption>Alpine research plots at the Rocky Mountain Biological Laboratory, Colorado.</figcaption>
   </figure>
   <figure>
-    <img src="{{ '/assets/img/field/rmbl_fieldwork.jpg' | relative_url }}" alt="Researchers take field measurements in alpine vegetation beneath a forested mountain slope" loading="lazy">
-    <figcaption>Field measurements at the Rocky Mountain Biological Laboratory, Colorado.</figcaption>
+    <img src="{{ '/assets/img/wordpress-legacy/originals/rockies_transect__uib_d1f52468.jpg' | relative_url }}" alt="A mountain transect with five arrows marking field sites at 2,475, 2,710, 2,815, 3,155, and 3,380 m; a location map is inset" loading="lazy">
+    <figcaption>Colorado field sites across a 2,475–3,380 m elevation gradient.</figcaption>
   </figure>
 </div>
