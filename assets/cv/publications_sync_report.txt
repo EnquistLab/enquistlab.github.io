@@ -1,7 +1,7 @@
-Publications Sync Report — 2026-12-17 10:49 UTC
+Publications Sync Report — 2026-12-18 10:22 UTC
 ============================================================
 
-CV entries parsed: 338
+CV entries parsed: 340
 In Press → published patches applied: 0
 Missing-paper insertions applied: 0
 Enforced override insertions applied: 1
