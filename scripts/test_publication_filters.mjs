@@ -7,6 +7,10 @@ const page = readFileSync(new URL("../_pages/publications.html", import.meta.url
 const script = page.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
 new Script(script);
 const filter = script.slice(script.indexOf("function applyFilter()"), script.indexOf("function debounce("));
+const overrides = script.slice(
+  script.indexOf("function applyOverrideTopics("),
+  script.indexOf("\n\n    const allItems", script.indexOf("function applyOverrideTopics("))
+);
 const topicClick = script.match(/button\.addEventListener\("click", function \(\) \{([\s\S]*?)\n\s*\}\);\n\s*tabsContainer/)[1];
 const clearClick = script.match(/clearBtn\.addEventListener\("click", function \(\) \{([\s\S]*?)\n\s*\}\);/)[1];
 
@@ -117,6 +121,37 @@ test("all topic restores the complete list without a query", () => {
   apply();
   assert.ok(items.every((item) => item.style.display === ""));
   assert.equal(context.resultCount.textContent, "3 papers in all.");
+});
+
+test("manual title overrides add multiple categories without removing automatic labels", () => {
+  const context = createContext({
+    publicationOverrides: [
+      {
+        title_hints: ["functional stoichiometry of primary producers"],
+        force_categories: ["ecological-stoichiometry", "metabolic-scaling-allometry"],
+      },
+      {
+        title_hints: ["density‐based mechanisms drive intraspecific diversity effects"],
+        force_categories: ["functional-ecology"],
+      },
+      {
+        title_hints: ["explainable artificial intelligence reveals spatially divergent effects of global change on mammals"],
+        force_categories: ["macroecology", "biodiversity", "conservation-impacts"],
+      },
+    ],
+  });
+  runInContext(overrides, context);
+  const result = runInContext('applyOverrideTopics("functional stoichiometry of primary producers", ["ecophysiology"])', context);
+  assert.deepEqual(Array.from(result).sort(), ["ecological-stoichiometry", "ecophysiology", "metabolic-scaling-allometry"]);
+  const unrelated = runInContext('applyOverrideTopics("unrelated article", ["ecophysiology"])', context);
+  assert.deepEqual(Array.from(unrelated), ["ecophysiology"]);
+  const durand = runInContext('applyOverrideTopics("density‐based mechanisms drive intraspecific diversity effects", [])', context);
+  assert.deepEqual(Array.from(durand), ["functional-ecology"]);
+  const song = runInContext(
+    'applyOverrideTopics("explainable artificial intelligence reveals spatially divergent effects of global change on mammals", [])',
+    context
+  );
+  assert.deepEqual(Array.from(song).sort(), ["biodiversity", "conservation-impacts", "macroecology"]);
 });
 
 test("filters use native button semantics and an accessible live result status", () => {

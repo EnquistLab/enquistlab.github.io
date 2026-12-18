@@ -1,6 +1,30 @@
 schema_version: 1
-last_updated: 2026-06-22
+last_updated: 2026-12-18
 overrides:
+  - id: OVERRIDE_2026_VAN_DE_WAAL_FUNCTIONAL_STOICHIOMETRY
+    title_hints:
+      - "functional stoichiometry of primary producers: elements of traits from cells to ecosystems"
+    force_categories:
+      - ecological-stoichiometry
+      - metabolic-scaling-allometry
+    rationale: User-requested overlap; the paper links elemental allocation, functional traits, and allometric scaling.
+
+  - id: OVERRIDE_2026_DURAND_INTRASPECIFIC_DIVERSITY
+    title_hints:
+      - "density‐based mechanisms drive intraspecific diversity effects"
+    force_categories:
+      - functional-ecology
+    rationale: Tests how genotypic diversity and density affect plant interactions and ecosystem functioning.
+
+  - id: OVERRIDE_2026_SONG_MAMMAL_GLOBAL_CHANGE
+    title_hints:
+      - "explainable artificial intelligence reveals spatially divergent effects of global change on mammals"
+    force_categories:
+      - macroecology
+      - biodiversity
+      - conservation-impacts
+    rationale: Assesses spatial patterns and projected global-change effects on distributions of 1,992 terrestrial mammal species.
+
   # PFTC consortium trait-data papers and stoichiometry/nutrient overlap
   - id: OVERRIDE_STOICH_2020_VANDVIK_GONGGA_CHINA_ELEVATION
     title_hints:
