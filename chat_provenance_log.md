@@ -816,3 +816,13 @@ Prompt: Brian requested that News move from More to the main navigation, that Op
 Changes: Promoted a lowercase news label after publications and removed the duplicate from More. Added optional navigation labels so open positions can be lowercase without changing its page heading; increased the navigation font from 0.83rem to 0.875rem while retaining the existing font.
 Design review: The Scandinavian design specialist recommended the placement, consistent lowercase labels, existing Source Sans 3 typeface, 0.875rem size, and checking the desktop collapse breakpoint before adjusting it.
 Verification: Jekyll build, Prettier, and whitespace checks passed. The keyboard specialist's static review found no issues. A local browser check confirmed the news link appears once, opens from the mobile menu with keyboard focus visible, and is active on the news page; both page headings remain unchanged. Desktop navigation fit was measured at 992, 1024, 1100, 1200, and 1440 CSS pixels without overlap, and the menu collapsed below 992 pixels.
+
+## 2026-12-17 - About page affiliation wrapping
+Prompt: Brian requested that the Santa Fe Institute link stay on the same line as the preceding text, without a forced line break or clipped text.
+Changes: Grouped the external professor text and Santa Fe Institute link into a single flexible item, and adjusted affiliation text to 1rem on very narrow screens while allowing natural wrapping when necessary.
+Clarification: Brian specified that both affiliations and their logos should share one line. Removed the subtitle's 48rem width constraint so the full line fits where space permits; narrow screens may wrap naturally rather than clipping.
+
+## 2026-12-17 - Home page mission statement wrapping
+Prompt: Brian requested that the word "use" not appear on a line by itself at the end of the home page mission statement.
+Changes: Slightly widened the mission text measure, applied browser-supported paragraph balancing, and kept "land use" together without changing the wording.
+Verification for both changes: Jekyll, Prettier, and whitespace checks passed. In a local browser, the full affiliation line fits without clipping at 992, 1024, 1200, and 1440 CSS pixels; at 320, 360, 375, and 768 pixels it wraps naturally and the Santa Fe text remains together. The mission statement has no isolated "use" and no paragraph overflow at 320, 375, 768, 992, 1024, and 1440 pixels.

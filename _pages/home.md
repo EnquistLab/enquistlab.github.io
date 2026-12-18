@@ -15,7 +15,7 @@ nav_order: 1
 </div>
 
 <div class="home-mission">
-  <p>We study how biodiversity, traits, and ecosystem function scale from individual organisms to whole ecosystems — and the mechanisms that determine how those patterns shift under climate change and land use.</p>
+  <p>We study how biodiversity, traits, and ecosystem function scale from individual organisms to whole ecosystems — and the mechanisms that determine how those patterns shift under climate change and land&nbsp;use.</p>
 </div>
 
 <div class="home-recruitment-status">

@@ -559,12 +559,20 @@ h4 {
 }
 
 // Affiliation logos in the about page subtitle
+.post .post-header .desc.about-affiliations {
+  max-width: none;
+}
+
 .affil-logos {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.3rem 0.5rem;
   line-height: 1.6;
+
+  @media (max-width: 360px) {
+    font-size: 1rem;
+  }
 }
 
 .affil-logo-link {
@@ -764,7 +772,7 @@ h4 {
 // Mission statement
 .home-mission {
   text-align: center;
-  max-width: 56ch;
+  max-width: 58ch;
   margin: var(--lab-space-large) auto;
 
   p {
@@ -772,7 +780,8 @@ h4 {
     font-size: var(--lab-text-lead);
     line-height: var(--lab-leading-body);
     color: var(--global-text-color);
-    max-width: 56ch;
+    max-width: 58ch;
+    text-wrap: pretty;
   }
 }
 

@@ -15,7 +15,7 @@ subtitle: >
     <a href="https://www.santafe.edu/" target="_blank" class="affil-logo-link" aria-label="Santa Fe Institute">
       <img src="/assets/img/logos/sfi_logo.svg" alt="SFI" class="affil-logo affil-logo--sfi">
     </a>
-    External Professor, <a href="https://www.santafe.edu/" target="_blank">Santa Fe Institute</a>
+    <span>External Professor, <a href="https://www.santafe.edu/" target="_blank">Santa Fe Institute</a></span>
   </span>
 
 header_image: /assets/img/field/field_opening.jpeg
