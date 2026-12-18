@@ -4,7 +4,7 @@ cv:
   email: benquist@arizona.edu
   location: Tucson, Arizona, USA
   image: wordpress/brian-enquist-feb2020-020.jpg
-  summary: "Professor at the University of Arizona, External Professor at the Santa Fe Institute, Honorary Research Associate at Oxford, and Co-director of Bridging Biodiversity and Conservation Science. Research spans macroecology, metabolic scaling theory, trait-based ecology, biodiversity informatics, and predictive biodiversity science. Citations > 70,000 · h-index 115 (Google Scholar — see profile for current figures) · > 250 peer-reviewed publications."
+  summary: "Professor at the University of Arizona, External Professor at the Santa Fe Institute, Honorary Research Associate at Oxford, and Co-director of Bridging Biodiversity and Conservation Science. Research spans macroecology, metabolic scaling theory, trait-based ecology, biodiversity informatics, and predictive biodiversity science. Google Scholar: 78,631 citations and h-index 122 as of November 12, 2026; see profile for current figures."
 
   social_networks:
     - network: GitHub
@@ -111,6 +111,11 @@ cv:
         end_date: 1999
 
     Awards and Honors:
+      - title: Royal Society Wolfson Fellow
+        awarder: Cambridge University
+        date: 2027
+        summary: "Awarded for 2027."
+
       - title: MacArthur Award
         awarder: Ecological Society of America
         date: 2026
@@ -145,8 +150,8 @@ cv:
 
       - title: Web of Science Highly Cited Researcher
         awarder: Clarivate Web of Science
-        date: 2025
-        summary: "Recognition years: 2018, 2019, 2020, 2025"
+        date: 2026
+        summary: "Recognition years: 2018, 2019, 2020, 2025, 2026"
 
       - title: George C. Mercer Award
         awarder: Ecological Society of America
@@ -168,6 +173,59 @@ cv:
         awarder: Fulbright Program
         date: 1995-1996
 
+      - title: Elected Chair, Metabolic Basis of Ecology and Evolution
+        awarder: Gordon Research Conference
+        date: 2010
+
+      - title: International Mobility Fellow
+        awarder: Charles University, Center for Theoretical Study
+        date: 2009
+
+      - title: Associate Research Fellow
+        awarder: Centre National de la Recherche Scientifique (CNRS)
+        date: 2009
+
+      - title: TEAM Fellow
+        awarder: Conservation International
+        date: 2007
+
+      - title: Center for Applied Biodiversity Science Fellow
+        awarder: Conservation International
+        date: 2002-2004
+        summary: "2002–2004."
+
+      - title: NSF Postdoctoral Research Fellowship
+        awarder: National Science Foundation
+        date: 1998-2000
+        summary: "1998–2000."
+
+      - title: Santa Fe Institute Postdoctoral Research Fellowship
+        awarder: Santa Fe Institute
+        date: 1998
+        summary: Declined.
+
+      - title: Visiting Scholar, Silwood Park
+        awarder: Imperial College
+        date: 1998
+
+      - title: Best Research Poster, Biology Research Day
+        awarder: University of New Mexico
+        date: 1998
+        summary: "Awarded in 1994 and 1998."
+
+      - title: NSF Graduate Research Training Fellowship
+        awarder: National Science Foundation
+        date: 1996-1998
+        summary: "1996–1998."
+
+      - title: Richard G. and Reba Beidleman Award for Excellence in Ecology
+        awarder: Colorado College
+        date: 1991
+
+      - title: Graduation with Distinction in Biology
+        awarder: Colorado College
+        date: 1991
+
     Projects:
       - name: Leadership and Professional Service
         summary: Major service and leadership roles.
@@ -176,32 +234,30 @@ cv:
           - Co-director, Bridging Biodiversity and Conservation Science (University of Arizona).
           - Editorial leadership across ecology and biogeography journals.
 
-    Volunteer:
-      - company: Ecology Letters
-        position: Associate Editor
-        location: Editorial Board
-        start_date: 2007
-        end_date: present
-
-      - company: Global Ecology and Biogeography
-        position: Associate Editor
-        location: Editorial Board
-        start_date: 2010
-        end_date: present
-
-      - company: Annual Review of Ecology, Evolution, and Systematics
-        position: Invited Guest Editor
-        location: Editorial Board
-        start_date: 2009
-        end_date: 2010
-
-      - company: Global Ecology and Biogeography
-        position: Editorial Board Member
-        location: Editorial Board
-        start_date: 2003
-        end_date: 2006
+    Editorial Service:
+      - bullet: "Associate Editor, Science Advances (begins January 2027)."
+      - bullet: "Associate Editor, Ecology Letters (November 2007–2025)."
+      - bullet: "Associate Editor, Global Ecology and Biogeography (2010–2025)."
+      - bullet: "Invited Guest Editor, Annual Review of Ecology, Evolution, and Systematics (2009–2010)."
+      - bullet: "Editorial Board, Global Ecology and Biogeography (2003–2006)."
+      - bullet: "Member of Faculty of 1000 (November 2005–January 2007)."
 
     Selected Publications:
+      - title: "From Cells to the Biosphere: The Expanding Role of Metabolic Scaling Theory in Biology"
+        authors:
+          - Enquist, B. J.; Kempes, C. P.
+        publisher: Annual Review of Ecology, Evolution, and Systematics
+        releaseDate: 2026
+        url: https://doi.org/10.1146/annurev-ecolsys-102924-040423
+        summary: "Volume 57, pages 643–679."
+
+      - title: Severe drought and warming increase the extinction risk of cacti
+        authors:
+          - Pillet, M. D. et al.; Enquist, B. J.
+        publisher: Nature
+        releaseDate: 2026
+        url: https://doi.org/10.1038/s41586-026-11265-1
+
       - title: "BIEN: A biodiversity informatics ecosystem advancing open and reproducible workflows for plant observation, plot, and trait data"
         authors:
           - Enquist, B. J. et al.
@@ -214,7 +270,8 @@ cv:
           - Guo, W.-Y. et al.; Enquist, B. J. and Svenning, J.-C.
         publisher: Nature Plants
         releaseDate: 2026
-        summary: In press.
+        url: https://doi.org/10.1038/s41477-025-02207-2
+        summary: "Volume 12, issue 2, pages 308–318."
 
       - title: Balancing land use for conservation, agriculture, and renewable energy
         authors:
