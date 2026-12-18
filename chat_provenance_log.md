@@ -2,6 +2,10 @@
 
 Tracks prompts that created or modified this project.
 
+19. Date: 2026-12-18
+    Prompt: "I would like to list out and summarize these grant priorities with your recommendations for higher priorities in a private website associated with my lab website. Can you email me weekly updates..."
+    Outcome: Added a hidden `/funding-scout/` Jekyll page for local private-dashboard preview, with an accessible password form and a disclosed client-side-only security limitation. Added `.gitignore` entries for the locally generated report include and password hash. Linked the University of Arizona International Research Support page. Local Funding Scout reports remain outside committed site content.
+
 18. Date: 2026-09-07
     Prompt: Remove the Mastodon link from the contact page and replace it with the supplied Bluesky profile link.
     Outcome: Updated the Contact page External Profiles list to link to `https://bsky.app/profile/bjenquist.bsky.social`.
@@ -842,3 +846,4 @@ Verification: Jekyll and Prettier passed; all six existing publication-filter te
 Recent-paper review: Inspected 32 publication entries from 2025–2026. Before curation, the two unclassified 2026 records were Durand et al., "Density-based mechanisms drive intraspecific diversity effects," and Song et al., "Explainable artificial intelligence reveals spatially divergent effects of global change on mammals." Crossref/publisher abstracts support adding Durand to Functional Ecology, and Song to Macroecology, Biodiversity, and Conservation Impacts. The 2025–2026 slice now has no unclassified entries.
 Changes: Added exact-title multi-category overrides for both papers, while preserving all automatic labels and the explicitly requested Van de Waal overlap. Added regression assertions for title matching, multiple forced categories, preservation of automatic labels, and no effect on unrelated papers.
 Final verification: Production Jekyll build passed; Prettier and whitespace checks passed; all seven publication filter/classification tests passed. Browser verification confirmed the Van de Waal paper appears once in Ecological Stoichiometry and Metabolic Scaling and Allometry; Durand appears once in Functional Ecology; Song appears once in Macroecology, Biodiversity, and Conservation Impacts. All 32 recent papers have at least one category. The scholarly-rigor review of Van de Waal's two requested categories returned PASS.
+Deployment: Commit `1701494b` is live; GitHub Pages deploy run `50387363304` succeeded. Live-browser verification confirmed all three title-specific memberships and no uncategorized records in the 32-entry 2025–2026 slice.
