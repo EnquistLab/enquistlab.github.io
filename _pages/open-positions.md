@@ -16,7 +16,10 @@ How do herbivore-plant interactions shape ecosystem functioning and climate? We 
 
 ### Position at a glance
 
+- **Duration:** 2½ years
 - **Host institution:** University of Arizona
+- **Location:** Tucson, Arizona; we are seeking candidates who will be physically based at the university
+- **Travel and fieldwork:** Funding includes travel and work at field sites, as well as team meetings and stays in Cambridge, UK
 - **Expected start:** Summer 2027
 - **Interviews:** Begin January 2027 and continue until the position is filled
 - **Official job announcement:** Forthcoming

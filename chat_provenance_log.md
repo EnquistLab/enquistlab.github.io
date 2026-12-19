@@ -2,6 +2,10 @@
 
 Tracks prompts that created or modified this project.
 
+20. Date: 2026-12-19
+    Prompt: Update the lab open position to specify a 2½-year position based physically at the University of Arizona in Tucson, with funding for travel and work at field sites and for team meetings and stays in Cambridge, UK.
+    Outcome: Updated the Open Positions page to state the duration, physical location, and travel and fieldwork funding.
+
 19. Date: 2026-12-18
     Prompt: "I would like to list out and summarize these grant priorities with your recommendations for higher priorities in a private website associated with my lab website. Can you email me weekly updates..."
     Outcome: Added a hidden `/funding-scout/` Jekyll page for local private-dashboard preview, with an accessible password form and a disclosed client-side-only security limitation. Added `.gitignore` entries for the locally generated report include and password hash. Linked the University of Arizona International Research Support page. Local Funding Scout reports remain outside committed site content.
@@ -854,3 +858,4 @@ Transcript archive: Copied the current session JSONL to the configured ClaudeArc
 Prompt: Brian requested that the lab website open in daytime (light) mode by default.
 Changes: Changed the theme preference fallback for unset or invalid settings to light and aligned Giscus' final fallback. Existing saved dark, light, and system settings remain supported.
 Verification: Five runtime preference assertions passed for unset, invalid, dark, and system settings; JavaScript syntax, Prettier, and whitespace checks passed. The contrast-master specialist rechecked the changed files and returned no findings. The production Jekyll build could not run because the required Bundler 4.0.4 is unavailable and Docker is not installed.
+Final-gate outcome: BLOCKED. The final gate confirmed the implementation and accessibility review, but a production Jekyll build remains unverified because the required Bundler is unavailable. It could not verify that this session has a current copy in the permanent transcript archive. No live browser verification, commit, or push was performed. The parent repository's unpushed state is an accepted local-only archive condition.
